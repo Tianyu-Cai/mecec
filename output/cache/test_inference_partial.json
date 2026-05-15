@@ -1,0 +1,3498 @@
+[
+  {
+    "id": "test_357_1",
+    "gpt_label": "Chandler is angry because Monica asked him to borrow his goggles, which he perceives as a personal attack and a way to provoke his anger."
+  },
+  {
+    "id": "test_404_3",
+    "gpt_label": "Joey is upset because he has not paid his phone bill, leading to a conflict with Chandler over the situation."
+  },
+  {
+    "id": "test_782_2",
+    "gpt_label": "Mark is happy to say goodbye to Rachel after she dropped a cup."
+  },
+  {
+    "id": "test_909_7",
+    "gpt_label": "Trudie's playful comment about Rachel's mother being Ben's mum caused her joy."
+  },
+  {
+    "id": "test_745_11",
+    "gpt_label": "Phoebe's angry reaction stems from Chandler's explicit denial that the movie was actually hers, which she interpreted as a direct insult or accusation."
+  },
+  {
+    "id": "test_457_0",
+    "gpt_label": "Rachel's surprise was triggered by Barry's sudden and dismissive comment about her bra, which she interpreted as a joke or a misunderstanding of his tone."
+  },
+  {
+    "id": "test_187_3",
+    "gpt_label": "Kim jokingly suggests a break and a cigarette while Nancy insists on a break and a cigarette, causing her to laugh and express joy."
+  },
+  {
+    "id": "test_569_1",
+    "gpt_label": "Fear triggered by Elizabeth's sudden realization that Ross is still inside the room despite her previous statement."
+  },
+  {
+    "id": "test_822_0",
+    "gpt_label": "The speaker is expressing sadness because the previous conversation revealed a misunderstanding that the zoo commercial was not believable, leading to the speaker's disappointment."
+  },
+  {
+    "id": "test_752_4",
+    "gpt_label": "Carol was surprised by Ross's comment about the space and the hot weather, leading to her joy."
+  },
+  {
+    "id": "test_924_4",
+    "gpt_label": "Phoebe was surprised to learn that Dr. Drake Remoray was a \"nice guy\" at first, which caused her joy."
+  },
+  {
+    "id": "test_444_2",
+    "gpt_label": "Lydia is expressing sadness because she was told she was alone and had to do it by herself, which she now realizes she was not."
+  },
+  {
+    "id": "test_292_5",
+    "gpt_label": "Earl expresses sadness by stating he has no work to do and is surrounded by people, leading to a realization of his own emptiness."
+  },
+  {
+    "id": "test_608_6",
+    "gpt_label": "Joey's laughter was triggered by the sudden realization that the candle was about to burn out, which made him feel happy and surprised."
+  },
+  {
+    "id": "test_796_8",
+    "gpt_label": "chandler is afraid that his wife will not go to Tulsa, causing him to say the wrong thing and feel threatened by the situation."
+  },
+  {
+    "id": "test_886_8",
+    "gpt_label": "Monica is happy because she is told she can make enough money to help her friends without having to pay for the knives."
+  },
+  {
+    "id": "test_246_1",
+    "gpt_label": "Monica's concern about Ross's comfort and her own worry about the situation caused her sadness."
+  },
+  {
+    "id": "test_464_12",
+    "gpt_label": "Rachel is expressing joy because she found a joke in the conversation that made her laugh."
+  },
+  {
+    "id": "test_913_13",
+    "gpt_label": "Joey agreed with Chandler that they had invented hammer darts, which caused him to express joy."
+  },
+  {
+    "id": "test_615_3",
+    "gpt_label": "All: Oh, hey, don't do that! Cut it out!"
+  },
+  {
+    "id": "test_29_2",
+    "gpt_label": "Monica is expressing joy because she perceives a humorous misunderstanding between Chandler and Ross regarding the proposal, leading to a playful exchange about inappropriate jokes."
+  },
+  {
+    "id": "test_252_3",
+    "gpt_label": "The reason Ross is happy is that Joey got him into San Diego."
+  },
+  {
+    "id": "test_236_9",
+    "gpt_label": "The vendor's anger stems from Joey's repeated mockery and insults about the tourists wearing the postcards, which the vendor perceives as unfair and disrespectful."
+  },
+  {
+    "id": "test_332_13",
+    "gpt_label": "Surprise triggered by Ross's realization that Joey is the \"nice one\" and he danced with the kids all night."
+  },
+  {
+    "id": "test_482_2",
+    "gpt_label": "The fireman's sarcastic remark about wrapping a property notice in a blanket and the subsequent confusion over the reset button caused the anger."
+  },
+  {
+    "id": "test_677_1",
+    "gpt_label": "Chandler's direct comment about Joey's manuscript burning caused Ross to express surprise."
+  },
+  {
+    "id": "test_980_10",
+    "gpt_label": "fear"
+  },
+  {
+    "id": "test_68_0",
+    "gpt_label": "Rachel is angry because Joey claims to know everything about Monica and Chandler's relationship, which contradicts his earlier statement that they are not in love."
+  },
+  {
+    "id": "test_673_18",
+    "gpt_label": "Ross is surprised because he has already told Rachel that the marriage is already annulled, causing him to question why he cannot proceed without her."
+  },
+  {
+    "id": "test_861_6",
+    "gpt_label": "Monica expresses sadness because she is shocked to learn that her mother is not a normal person, leading to a reaction of disbelief and embarrassment."
+  },
+  {
+    "id": "test_671_12",
+    "gpt_label": "Disgust"
+  },
+  {
+    "id": "test_84_4",
+    "gpt_label": "Rachel's surprise stems from the sudden revelation that her fiancé cannot see her, which directly contradicts her previous statement that he can."
+  },
+  {
+    "id": "test_306_1",
+    "gpt_label": "Ross was happy because Carol had asked him to see her the next night."
+  },
+  {
+    "id": "test_315_1",
+    "gpt_label": "Joy caused by Monica's enthusiastic response to the question about the catering business."
+  },
+  {
+    "id": "test_366_15",
+    "gpt_label": "Surprise at Chandler's repeated, nonsensical \"bing\" and \"boom\" comments, which he used to describe his breakup as a \"gift\" and \"breakup together."
+  },
+  {
+    "id": "test_522_3",
+    "gpt_label": "Rachel is surprised by the sudden announcement of a late reservation that she will not be able to attend."
+  },
+  {
+    "id": "test_354_6",
+    "gpt_label": "Phoebe's statement of missing Janice and Chandler Bing's immediate reaction to the news caused her sadness."
+  },
+  {
+    "id": "test_93_1",
+    "gpt_label": "Joy is expressed due to the sudden realization that the nuclear holocaust is the last man on earth and Monica's reaction to the joke."
+  },
+  {
+    "id": "test_535_0",
+    "gpt_label": "Hoshi is delighted to be told that Pete is adding new operators, which causes him to laugh and express joy."
+  },
+  {
+    "id": "test_716_4",
+    "gpt_label": "The head librarian's statement about understaffing and the librarian's refusal to help caused Ross's anger."
+  },
+  {
+    "id": "test_54_1",
+    "gpt_label": "Rachel is expressing sadness because she feels forced to marry Bobby and is upset by Joey's refusal to stand by her."
+  },
+  {
+    "id": "test_768_5",
+    "gpt_label": "Monica is expressing joy because she is relieved that Chandler has fallen off, which was a surprise and a source of amusement."
+  },
+  {
+    "id": "test_442_3",
+    "gpt_label": "Joy, because Joey's joy is triggered by Ross's statement that he will fill out an application, which implies a positive outcome for the kitchen situation."
+  },
+  {
+    "id": "test_271_0",
+    "gpt_label": "Rachel's surprise was triggered by Katie's repeated use of the phrase \"too much\" to describe Joey, which she had previously used to describe her own feelings."
+  },
+  {
+    "id": "test_514_2",
+    "gpt_label": "Joy is expressed because Joey was surprised that the stage director was not expecting a lot of calls."
+  },
+  {
+    "id": "test_476_0",
+    "gpt_label": "The target utterance expresses sadness because Ross's previous statement about being scared in the room and Monica's mention of a fire created a shared sense of fear and distress, leading Phoebe to react with shock and sadness."
+  },
+  {
+    "id": "test_640_0",
+    "gpt_label": "Mr. Posner complimented Ms. Green's impressive resume and her mentorship, which triggered Rachel's joy by confirming the positive aspects of the conversation."
+  },
+  {
+    "id": "test_336_3",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_840_9",
+    "gpt_label": "Phoebe is expressing joy because she is sharing a list of three positive life values with Rachel, which she finds surprising and amusing."
+  },
+  {
+    "id": "test_516_1",
+    "gpt_label": "monica: oh wait! stop! stop! stop!"
+  },
+  {
+    "id": "test_966_3",
+    "gpt_label": "Surprise triggered by the realization that the man was talking to the baby."
+  },
+  {
+    "id": "test_22_4",
+    "gpt_label": "Chandler's sadness stems from Monica's repeated dismissal of the conflict as a \"fight\" and her dismissive comment about being \"cute,\" which he interprets as a rejection of the relationship, leading to his final statement that the relationship is over."
+  },
+  {
+    "id": "test_167_7",
+    "gpt_label": "Phoebe's anger stems from Rachel's complete theft of her answer and its return to her, which she perceives as a betrayal of her own knowledge."
+  },
+  {
+    "id": "test_828_5",
+    "gpt_label": "Rachel was surprised by the sudden realization that her friend's machine was hers and that she had saved it."
+  },
+  {
+    "id": "test_273_3",
+    "gpt_label": "Chandler's refusal to disclose Monica's past actions and his subsequent apology for his own past behavior caused the sadness."
+  },
+  {
+    "id": "test_963_3",
+    "gpt_label": "Chandler's remark about bullets and the fact that she slept with someone three hours after breaking up caused Ross's anger."
+  },
+  {
+    "id": "test_977_14",
+    "gpt_label": "anger"
+  },
+  {
+    "id": "test_51_1",
+    "gpt_label": "Rachel: Hi!"
+  },
+  {
+    "id": "test_666_12",
+    "gpt_label": "Danny asked for a ladle, which Monica had just offered, causing her joy."
+  },
+  {
+    "id": "test_793_7",
+    "gpt_label": "Rachel: And a crappy New Year."
+  },
+  {
+    "id": "test_474_0",
+    "gpt_label": "Surprise"
+  },
+  {
+    "id": "test_206_18",
+    "gpt_label": "Carol is angry because she is upset with Ross over a misunderstanding about her son's name and a physical cramp she experienced."
+  },
+  {
+    "id": "test_558_5",
+    "gpt_label": "Joy is expressed due to the social interaction where Rachel's comment about the wrong idea of telling a guy she wanted a fling causes Chandler to laugh and agree."
+  },
+  {
+    "id": "test_47_0",
+    "gpt_label": "Joey is expressing sadness because he is upset that Monica told Rachel that Joey and Chandler were together, which contradicts his own statement that they are not."
+  },
+  {
+    "id": "test_961_5",
+    "gpt_label": "The target utterance is a direct response to Ross's explanation that he was writing a nasty letter to Emily and was going to skip the movie, causing Phoebe to react with surprise."
+  },
+  {
+    "id": "test_246_0",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_652_2",
+    "gpt_label": "Chandler's remark about the beautiful woman and her ability to make women look like short fat bald men triggered joy in Monica."
+  },
+  {
+    "id": "test_964_3",
+    "gpt_label": "The speaker is expressing joy because she received a message from her grandfather that she had wanted to tell her, which she now feels relieved to have received."
+  },
+  {
+    "id": "test_426_5",
+    "gpt_label": "Phoebe expresses joy by offering a loan to Roger and stating she will return him, indicating a positive social interaction and a desire to make amends."
+  },
+  {
+    "id": "test_967_6",
+    "gpt_label": "Rachel was surprised to hear Mia Hamm's name and felt joy at the realization that Joey had succeeded."
+  },
+  {
+    "id": "test_886_13",
+    "gpt_label": "Phoebe is happy because she was told to cut a tin can with a steak knife without paying for it."
+  },
+  {
+    "id": "test_680_14",
+    "gpt_label": "Rachel had been through so much and was upset about it."
+  },
+  {
+    "id": "test_450_12",
+    "gpt_label": "Rachel was surprised by Phoebe's admission that he had broken up with the firefighter."
+  },
+  {
+    "id": "test_878_2",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_722_1",
+    "gpt_label": "Joey's reaction to \"much\" was a surprise and a playful correction of his earlier statement about the hot dog, causing him to laugh and express joy."
+  },
+  {
+    "id": "test_820_7",
+    "gpt_label": "Joey was surprised by Monica's comment about the movie being \"really classy\" and the director being the next Martin Scorsese, which triggered his joy."
+  },
+  {
+    "id": "test_83_4",
+    "gpt_label": "Joy caused by a sudden realization that Chandler was lying about his apartment location."
+  },
+  {
+    "id": "test_775_13",
+    "gpt_label": "The target utterance is a direct response to Monica's exclamation of \"Oh my god!\" regarding Ross's behavior in the library, triggering joy through shared amusement and emotional relief."
+  },
+  {
+    "id": "test_939_4",
+    "gpt_label": "Surprise triggered by the revelation that phoebe was engaged and the subsequent comment about Ross being the puppet master."
+  },
+  {
+    "id": "test_657_8",
+    "gpt_label": "Megan asked about her photographer and received a joke about the wedding details, leading to her joy."
+  },
+  {
+    "id": "test_888_8",
+    "gpt_label": "Ross was surprised by Emily's description of Liam's bad knees and the implication that he would be hurt, leading to his reaction."
+  },
+  {
+    "id": "test_507_14",
+    "gpt_label": "The target utterance expresses joy because the speaker's previous statements about the situation being \"things happen\" and \"you don't plan these things\" were interpreted as a joke or a playful comment, leading to the speaker's reaction."
+  },
+  {
+    "id": "test_256_14",
+    "gpt_label": "Rachel is angry because she feels miserable and wants people to leave to stop bothering her."
+  },
+  {
+    "id": "test_912_7",
+    "gpt_label": "Joy, triggered by the sudden realization that the pants were burning up and the woman's attempt to snuggle, which led to a humorous confrontation about the woman's intentions."
+  },
+  {
+    "id": "test_4_3",
+    "gpt_label": "Surprise triggered by Monica's sudden realization that Joey overslept and is now in a state of distress, prompting him to express shock at the absurdity of his situation."
+  },
+  {
+    "id": "test_22_10",
+    "gpt_label": "Monica is angry because she feels cheated and betrayed by Chandler's repeated lies about the relationship ending, which she perceives as a pattern of manipulation rather than a genuine breakup."
+  },
+  {
+    "id": "test_455_3",
+    "gpt_label": "Rachel expresses sadness due to the conflict between her own paranoid thoughts and Julie's claim that Ross is crazy about her, which she interprets as a misunderstanding."
+  },
+  {
+    "id": "test_892_1",
+    "gpt_label": "chandler is expressing sadness because he is upset that Joey is not going to meet him, which is a concrete conversational trigger for his reaction."
+  },
+  {
+    "id": "test_933_16",
+    "gpt_label": "Monica's surprise was reacting to Joey's casual, non-work-related comment about being friendly, which contradicted her earlier question about his employment status."
+  },
+  {
+    "id": "test_222_1",
+    "gpt_label": "Surprise at the revelation that Doug's ex-wife was out and the divorce was finalized."
+  },
+  {
+    "id": "test_961_6",
+    "gpt_label": "The speaker is expressing sadness because they were up all night writing a nasty letter to Emily, which was perfect, and now it is all covered in other things."
+  },
+  {
+    "id": "test_679_13",
+    "gpt_label": "Joey is angry because he is told he cannot use Chandler's computer to find porn, which he feels is only because it is right there when he turns it on."
+  },
+  {
+    "id": "test_662_0",
+    "gpt_label": "Surprise"
+  },
+  {
+    "id": "test_756_2",
+    "gpt_label": "Monica's joy was triggered by Richard's playful correction and her own agreement to the platonic relationship, which she had previously expressed as a word."
+  },
+  {
+    "id": "test_212_6",
+    "gpt_label": "Janice is expressing sadness because she is upset that Chandler is leaving, as she previously told him she would not leave until he gets on the plane."
+  },
+  {
+    "id": "test_468_1",
+    "gpt_label": "Monica ordered a stripper for the shower, which triggered anger because Monica felt she was being treated as a child and was upset about the inappropriate request."
+  },
+  {
+    "id": "test_415_9",
+    "gpt_label": "Disgust due to the explicit and inappropriate reference to Monica's past relationship with Rachel."
+  },
+  {
+    "id": "test_596_3",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_757_7",
+    "gpt_label": "anger"
+  },
+  {
+    "id": "test_54_21",
+    "gpt_label": "Rachel's statement that forcing her to marry Bobby will make the situation happen, combined with Joey's fear of being told by his mother and his own fear of his uncle, caused her expression of fear."
+  },
+  {
+    "id": "test_654_0",
+    "gpt_label": "The speaker is expressing extreme regret and distress over a previous misunderstanding or conflict, as indicated by the repeated \"so sorry\" and the context of a previous argument or dispute."
+  },
+  {
+    "id": "test_619_1",
+    "gpt_label": "Rachel expresses joy by confirming her own well-being and reassuring her partner that her relationship with Ross is stable, which is the direct trigger for her happiness."
+  },
+  {
+    "id": "test_861_17",
+    "gpt_label": "The target utterance is a direct response to Monica's description of her mother stealing mint candies from restaurants, which triggered Ross's realization that he loved the candy."
+  },
+  {
+    "id": "test_450_14",
+    "gpt_label": "The speaker is expressing joy because of the social interaction where Monica asks Phoebe to bring two guests for a wedding, which triggers a humorous and supportive response from Phoebe."
+  },
+  {
+    "id": "test_374_5",
+    "gpt_label": "Surprise"
+  },
+  {
+    "id": "test_605_8",
+    "gpt_label": "Julie's repeated apologies and the subsequent statement that she cannot wait for her friends to meet her reveal a deep disappointment and frustration with her perceived judgment and ridicule, causing her sadness."
+  },
+  {
+    "id": "test_744_7",
+    "gpt_label": "The speaker's surprise was triggered by the realization that the person was female, despite the previous conversation suggesting a male partner."
+  },
+  {
+    "id": "test_140_11",
+    "gpt_label": "Joey is angry because he feels he cannot write a play or movie despite his own advice to make up a schedule, leading to a conflict over his career aspirations."
+  },
+  {
+    "id": "test_547_1",
+    "gpt_label": "Barry's direct correction of Rachel's statement about being \"crazy\" and the subsequent praise for the sink highlight a specific misunderstanding and a shared positive experience that triggered her joy."
+  },
+  {
+    "id": "test_261_3",
+    "gpt_label": "Phoebe Sr. was surprised by the cute puppy comment, which triggered her subsequent reaction of being mad at Phoebe."
+  },
+  {
+    "id": "test_358_5",
+    "gpt_label": "Surprise triggered by Ross's statement that the people died were just coincidences, which contradicted Phoebe's earlier claim that they were actually invisible dentists."
+  },
+  {
+    "id": "test_539_2",
+    "gpt_label": "Surprise at being asked about her attractiveness after she claims she cried herself to sleep."
+  },
+  {
+    "id": "test_237_5",
+    "gpt_label": "Julio insulted Monica by calling her a \"friend\" and then falsely claiming the poem was about her, causing her to feel disrespected and misunderstood."
+  },
+  {
+    "id": "test_241_2",
+    "gpt_label": "Phoebe's joy stems from her satisfaction with Rachel's suggestion that she be totally okay with Mike's sister's invitation."
+  },
+  {
+    "id": "test_775_2",
+    "gpt_label": "The target utterance is a direct reaction to the speaker's (ross) joke about the Disney ride breaking down, which caused the listener (all) to react with surprise."
+  },
+  {
+    "id": "test_898_3",
+    "gpt_label": "Joy is expressed due to the surprise and amusement at the blind man's unexpected sight restoration."
+  },
+  {
+    "id": "test_94_2",
+    "gpt_label": "Rachel is afraid of being labeled a horrible person and losing her job, as she is being told to make her assistant a buyer and raise her salary."
+  },
+  {
+    "id": "test_526_13",
+    "gpt_label": "Ross dismisses Isabella's list of five famous people as flattery, causing her to feel embarrassed and upset."
+  },
+  {
+    "id": "test_900_7",
+    "gpt_label": "Mischa complimented Phoebe's eyes, causing her to react with joy."
+  },
+  {
+    "id": "test_632_12",
+    "gpt_label": "Monica expresses joy by agreeing with Rachel's statement that she loves Joey, despite Monica's previous criticism of the marriage."
+  },
+  {
+    "id": "test_907_0",
+    "gpt_label": "Surprise because Phoebe asked the smoking woman to apologize to a tree, which the woman refused."
+  },
+  {
+    "id": "test_229_3",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_617_6",
+    "gpt_label": "Phoebe is expressing anger because she is being told to take care of herself and her own hopes are being dismissed, leading to a conflict over her own living situation."
+  },
+  {
+    "id": "test_835_6",
+    "gpt_label": "chandler: i'm gonna kill myself"
+  },
+  {
+    "id": "test_578_6",
+    "gpt_label": "Eric was surprised by the contradiction between his statement that he could be Chandler's roommate and the fact that his roommate had told him in person."
+  },
+  {
+    "id": "test_964_13",
+    "gpt_label": "Rachel expresses sadness because Ross made a joke about her nose bleeding while she was trying to explain her grandfather's death."
+  },
+  {
+    "id": "test_98_9",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_175_17",
+    "gpt_label": "She is angry because Tag is making a joke about her crotch while she is being serious about the contracts."
+  },
+  {
+    "id": "test_275_2",
+    "gpt_label": "Rachel is shocked because Joey is jokingly claiming she is a \"gossiping\" person and threatening to be a \"gossiping\" person, causing her to feel appalled and confused."
+  },
+  {
+    "id": "test_986_2",
+    "gpt_label": "Rachel's repeated use of the phrase \"phone doing it\" triggers a surprise and disappointment, leading to her emotional reaction."
+  },
+  {
+    "id": "test_574_3",
+    "gpt_label": "Chandler's request for a second conversation is triggered by Joey's sudden, hysterical outburst, which prompts him to apologize for not telling Monica and Chandler about the situation."
+  },
+  {
+    "id": "test_442_4",
+    "gpt_label": "Chandler's statement that he is a \"bad person\" is a direct reference to Joey's previous accusation that he knew they were trying to get rid of him, causing Joey to feel insulted and angry."
+  },
+  {
+    "id": "test_717_10",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_56_2",
+    "gpt_label": "Surprise"
+  },
+  {
+    "id": "test_787_3",
+    "gpt_label": "Joey is expressing joy over a shared pizza meal with his roommate, which he jokingly calls a mistake."
+  },
+  {
+    "id": "test_22_13",
+    "gpt_label": "Monica's surprise at Chandler's admission of a past fight triggered her joy by validating his honesty and offering a new relationship opportunity."
+  },
+  {
+    "id": "test_735_7",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_237_4",
+    "gpt_label": "Rachel is surprised by Chandler's detailed, humorous, and slightly absurd explanation of his aptitude tests, which contrasts sharply with her previous concern about her nipples."
+  },
+  {
+    "id": "test_665_13",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_857_7",
+    "gpt_label": "Monica expresses sadness because she feels rejected by Ross for staying in one place, leading to a conflict over her need to get up early for a flight."
+  },
+  {
+    "id": "test_695_3",
+    "gpt_label": "Rachel is expressing fear due to the escalating conflict and repeated accusations of her brother's behavior."
+  },
+  {
+    "id": "test_478_7",
+    "gpt_label": "Joey is expressing joy because he heard Monica jokingly suggest that Chandler is a \"French guy\" and Monica jokingly asked why Chandler would want to get married, which triggered his laughter."
+  },
+  {
+    "id": "test_619_6",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_806_16",
+    "gpt_label": "Joey's joy stems from the specific social interaction where Rachel explicitly states she is not going to be alone in this, which triggered his emotional response."
+  },
+  {
+    "id": "test_589_6",
+    "gpt_label": "Surprise triggered by the sudden revelation that the universe cares about the speaker, which contrasts with the previous statement about the speaker's lack of care."
+  },
+  {
+    "id": "test_59_2",
+    "gpt_label": "Rachel is angry because she feels rejected and embarrassed by Ross's dismissive comment about her clothes."
+  },
+  {
+    "id": "test_844_10",
+    "gpt_label": "Joy is expressed due to Joey's self-introduction and the humorous contrast between his role as an actor and his lack of knowledge about dinosaurs."
+  },
+  {
+    "id": "test_536_2",
+    "gpt_label": "Rachel was surprised and disappointed that Monica had told her about the mascot project, leading to a humorous and emotional exchange about her past relationship with Chip Matthews."
+  },
+  {
+    "id": "test_829_0",
+    "gpt_label": "The target utterance expresses anger because the speaker is being told that a good job offer does not change the fact that the company is evil, which is a direct contradiction and a source of conflict."
+  },
+  {
+    "id": "test_667_1",
+    "gpt_label": "Chandler's statement that he has a condom in his wallet and that he will return it, which Monica initially thought was stealing, triggered her joy."
+  },
+  {
+    "id": "test_34_10",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_812_12",
+    "gpt_label": "Monica was surprised by Chandler's compliment about the earrings, leading to a positive emotional response."
+  },
+  {
+    "id": "test_551_0",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_548_1",
+    "gpt_label": "Monica is happy because Chandler joked about his corneas and Monica suggested she go to the pool to reserve chairs, which is a specific conversational trigger for her reaction."
+  },
+  {
+    "id": "test_857_6",
+    "gpt_label": "Ross expressed joy by acknowledging Monica's late-night plane catch and Chandler's agreement to stay with her, which triggered his gratitude for their help."
+  },
+  {
+    "id": "test_474_5",
+    "gpt_label": "Surprise"
+  },
+  {
+    "id": "test_298_4",
+    "gpt_label": "Ross was upset because Monica told him to let go, implying she was angry or disappointed that he was left holding the ball."
+  },
+  {
+    "id": "test_619_0",
+    "gpt_label": "Rachel is surprised because Janice's statement that Ross is getting divorced after meeting someone else and getting married contradicts her previous claim that Ross is not doing it alone."
+  },
+  {
+    "id": "test_768_7",
+    "gpt_label": "Janice is expressing joy because she heard Chandler mention she had an invasive vaginal exam and was told the situation was fun, which triggered her emotional reaction."
+  },
+  {
+    "id": "test_308_2",
+    "gpt_label": "The supervisor's suggestion to try a trial run was the concrete conversational trigger that caused Phoebe to express joy."
+  },
+  {
+    "id": "test_64_4",
+    "gpt_label": "Monica was upset because she felt the couple was ignoring her request to perform their wedding, leading to a conflict over the legitimacy of their marriage."
+  },
+  {
+    "id": "test_791_8",
+    "gpt_label": "Joey's reaction to Rachel's comment about postponing sex and the idea of going out on a date with a pregnant lady was triggered by the specific social interaction and the humorous misunderstanding about the date's purpose."
+  },
+  {
+    "id": "test_687_7",
+    "gpt_label": "Rachel's surprise was triggered by the specific remark that the mail guy had no idea there was something going on between them."
+  },
+  {
+    "id": "test_297_3",
+    "gpt_label": "Monica asks Phoebe to hold on for one minute, which causes Phoebe to express joy."
+  },
+  {
+    "id": "test_95_3",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_349_6",
+    "gpt_label": "Monica expresses sadness because Ross misunderstood her statement about the license revocation as an accident involving oil and slipping, leading to a misunderstanding that caused her distress."
+  },
+  {
+    "id": "test_906_5",
+    "gpt_label": "Rachel's surprise is triggered by Monica's explanation that the cinnamon stick has an eraser, which she interprets as a joke."
+  },
+  {
+    "id": "test_964_11",
+    "gpt_label": "Rachel expresses disgust because she heard Ross describe her grandfather's death and the situation as ridiculous."
+  },
+  {
+    "id": "test_990_17",
+    "gpt_label": "disgust"
+  },
+  {
+    "id": "test_305_3",
+    "gpt_label": "Joey's second thoughts about copying needs and need for more time to think about it were the concrete conversational trigger that caused his joy."
+  },
+  {
+    "id": "test_763_10",
+    "gpt_label": "Monica's joy stems from Chandler's enthusiastic agreement to share the room idea, which directly triggered her response."
+  },
+  {
+    "id": "test_58_2",
+    "gpt_label": "Chandler's repeated use of \"last time\" and \"you\" to refer to Monica's previous behavior, combined with her dismissive \"I'm a slut,\" caused her to express joy."
+  },
+  {
+    "id": "test_389_1",
+    "gpt_label": "Monica's angry reaction stems from the sudden and unexpected revelation that her mother fell asleep on her tummy while she was napping, which she perceives as a betrayal of trust and a source of deep disappointment."
+  },
+  {
+    "id": "test_531_6",
+    "gpt_label": "The student's repeated questions about the accent and the lecture prompted a sudden realization that he had screwed up, leading to his sadness."
+  },
+  {
+    "id": "test_905_0",
+    "gpt_label": "Chandler is upset because Monica and Joey feel responsible for Joey's new book, which makes him feel guilty about his own lack of interest in it."
+  },
+  {
+    "id": "test_81_11",
+    "gpt_label": "Phoebe is angry because Joey lied about never telling Ross about his birthday party and then claimed he was the last one to know Joey's crush, which contradicts the truth and makes her feel betrayed."
+  },
+  {
+    "id": "test_876_1",
+    "gpt_label": "Joey is angry because Chandler's repeated, loud, and aggressive \"joey\" calls and the subsequent \"did-did-did i wake you?\" comment are perceived as mocking, insulting, and abusive, causing Joey to react with extreme anger."
+  },
+  {
+    "id": "test_321_4",
+    "gpt_label": "The target utterance is a direct response to the speaker's repeated use of the word \"sex,\" which the speaker immediately corrected as \"our sex,\" causing the speaker to react with shock and disbelief."
+  },
+  {
+    "id": "test_437_0",
+    "gpt_label": "Joey insulted Chandler and made a joke about him being a killer, provoking anger."
+  },
+  {
+    "id": "test_285_5",
+    "gpt_label": "Rachel is expressing joy because she is surprised that Joey thinks she is too big for his mouth."
+  },
+  {
+    "id": "test_596_0",
+    "gpt_label": "Joey is angry because he is being told he doesn't have a Porsche and is being left with his family while he is in character."
+  },
+  {
+    "id": "test_208_8",
+    "gpt_label": "Joey's surprise was triggered by Rachel's statement that Ross would meet his real family, which Joey interpreted as a joke about Ross's lack of family."
+  },
+  {
+    "id": "test_415_0",
+    "gpt_label": "Ross is expressing disgust at Joey's repeated admission that he forgot about Rachel, which contradicts his earlier statement that he had that whole Rachel thing."
+  },
+  {
+    "id": "test_541_15",
+    "gpt_label": "Ross's reaction to the explicit suggestion of \"dirty talk\" and \"threesome\" indicates he is experiencing sexual frustration or disappointment, likely because the previous conversation about sex life was not working or was too explicit, leading to a humorous or resigned response."
+  },
+  {
+    "id": "test_551_3",
+    "gpt_label": "Monica is expressing joy because she is sharing a positive, humorous, and intimate moment with Phoebe, specifically highlighting Phoebe's enjoyment of the homemade potato chips."
+  },
+  {
+    "id": "test_989_8",
+    "gpt_label": "Rachel expresses fear because she is told to move quickly to avoid the cheesecake going bad."
+  },
+  {
+    "id": "test_830_5",
+    "gpt_label": "chandler's repeated, exaggerated \"varrrrroom\" and \"hey!\" triggered a sudden, exaggerated reaction of joy, likely due to the absurdity of the situation."
+  },
+  {
+    "id": "test_110_4",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_393_0",
+    "gpt_label": "Joey was surprised by Liam's repeated, aggressive commands to get in the bloody scrum, causing him to refuse the request."
+  },
+  {
+    "id": "test_578_2",
+    "gpt_label": "Eric is expressing joy because he is about to move into his new apartment."
+  },
+  {
+    "id": "test_203_3",
+    "gpt_label": "The target utterance expresses joy because Ross asks a specific, detailed question about the baby's kicking, which triggers Rachel's surprise and subsequent explanation of the event."
+  },
+  {
+    "id": "test_392_5",
+    "gpt_label": "Phoebe's reaction to Joey's comment about the duck and chicken being having fun is a surprise that causes her to express joy."
+  },
+  {
+    "id": "test_902_15",
+    "gpt_label": "Mr. Geller is angry because he is being rude to Chandler while he is trying to get him to stop talking to Phoebe."
+  },
+  {
+    "id": "test_17_9",
+    "gpt_label": "Monica is angry because she feels betrayed by Ross's refusal to see her chiropractor and his refusal to pick her father up, leading to her accusation that Ross is using their divorce to sell mattresses."
+  },
+  {
+    "id": "test_184_0",
+    "gpt_label": "Monica's repeated comments about embarrassing noises and massaging, combined with Phoebe's sudden realization that she is being mocked by clients, caused the target utterance to express sadness."
+  },
+  {
+    "id": "test_615_22",
+    "gpt_label": "Rachel's reaction to the hair and gloves coming out is angry because she feels the hair is coming out and the gloves are on, which she interprets as a negative consequence of the previous conversation."
+  },
+  {
+    "id": "test_792_12",
+    "gpt_label": "anger"
+  },
+  {
+    "id": "test_57_2",
+    "gpt_label": "Fear triggered by the speaker's repeated denial of their own identity and the implied threat of rejection."
+  },
+  {
+    "id": "test_761_1",
+    "gpt_label": "Rachel was amused by Monica's playful teasing and the humorous context of the conversation."
+  },
+  {
+    "id": "test_288_1",
+    "gpt_label": "Joy is expressed due to the situation described in the dialogue."
+  },
+  {
+    "id": "test_55_2",
+    "gpt_label": "Phoebe is expressing joy because she is surprised by Rachel's statement that she doesn't need to walk around naked."
+  },
+  {
+    "id": "test_56_8",
+    "gpt_label": "Rachel's repeated claims of seeing the baby and expressing disbelief that she didn't see it, combined with her subsequent apology for lying, caused her joy."
+  },
+  {
+    "id": "test_645_16",
+    "gpt_label": "Phoebe was amused by Ross's joke about being a quick shower and not being a sexual thing."
+  },
+  {
+    "id": "test_571_4",
+    "gpt_label": "Joey is expressing sadness because he is being told to retract a device that is still poking a dead man, causing him to feel helpless and disappointed."
+  },
+  {
+    "id": "test_814_1",
+    "gpt_label": "Rachel's surprise at Ross's disbelief caused her to express joy."
+  },
+  {
+    "id": "test_406_3",
+    "gpt_label": "Rachel is happy because she is surprised to hear Phoebe say \"woo\" in response to Joey's greeting."
+  },
+  {
+    "id": "test_261_0",
+    "gpt_label": "Joey's surprise stems from the sudden revelation that Ross has already proposed the name \"Joseph\" to him, which he initially thought was a joke."
+  },
+  {
+    "id": "test_939_17",
+    "gpt_label": "Phoebe is expressing joy at hearing Rachel's comment about Ross, which she finds amusing and confirms her previous joke about the fiancée."
+  },
+  {
+    "id": "test_680_1",
+    "gpt_label": "Rachel's surprise stems from Monica's admission that she was the first guest at the hotel, which directly contradicts her previous statement that she had been through much."
+  },
+  {
+    "id": "test_278_3",
+    "gpt_label": "The speaker expresses fear due to a previous statement about an unbearable living situation."
+  },
+  {
+    "id": "test_621_4",
+    "gpt_label": "Rachel is angry because Ross insulted her and made a disparaging comment about her past, which she feels is unfair and hurtful."
+  },
+  {
+    "id": "test_421_7",
+    "gpt_label": "Joey's fear is caused by Rachel's direct, personal invitation to share her feelings, which triggers his defensive and anxious response."
+  },
+  {
+    "id": "test_222_14",
+    "gpt_label": "Disgust caused by Monica's repeated refusal to attend a wedding due to Monica's own past behavior at an engagement party."
+  },
+  {
+    "id": "test_557_1",
+    "gpt_label": "The delivery went out to her and she realized it was the only thing left in her store, causing her to feel embarrassed and upset."
+  },
+  {
+    "id": "test_572_16",
+    "gpt_label": "Rachel expresses sadness because she is shocked to learn that her husband is looking at her."
+  },
+  {
+    "id": "test_333_4",
+    "gpt_label": "Tour guide: Only the people in the white coats sit over there, and only the people in the blue blazers sit here."
+  },
+  {
+    "id": "test_574_17",
+    "gpt_label": "Monica expresses joy by agreeing with Joey's statement that she cannot tell anyone about the event, despite the underlying conflict about privacy."
+  },
+  {
+    "id": "test_31_3",
+    "gpt_label": "Surprise"
+  },
+  {
+    "id": "test_664_6",
+    "gpt_label": "Joey is expressing joy because he is jokingly telling Ross to tell his uncle Lenny about a swimming myth."
+  },
+  {
+    "id": "test_923_4",
+    "gpt_label": "The speaker is expressing sadness because she is being transferred to Yemen."
+  },
+  {
+    "id": "test_366_4",
+    "gpt_label": "Surprise at Chandler's repeated \"bing\" and \"boom\" metaphors, which he used to describe his breakup with Janice."
+  },
+  {
+    "id": "test_471_4",
+    "gpt_label": "Ross was happy because Julie compared Rachel's feelings to hers, which made Ross feel better."
+  },
+  {
+    "id": "test_906_2",
+    "gpt_label": "Monica's surprise and apology triggered her joy by realizing the joke was a misunderstanding of the cider's eraser."
+  },
+  {
+    "id": "test_240_1",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_307_9",
+    "gpt_label": "Ross asked Monica about the Ukrainian kid's father, leading to Monica's surprise and joy."
+  },
+  {
+    "id": "test_993_0",
+    "gpt_label": "Joy"
+  },
+  {
+    "id": "test_652_13",
+    "gpt_label": "Phoebe's surprise at Chandler's comment about seeing beautiful women with nothing caused her joy."
+  },
+  {
+    "id": "test_972_6",
+    "gpt_label": "The cause of his joy was his reflection on the specific incident of pinning Taylor down and tickling her until she cried."
+  },
+  {
+    "id": "test_960_0",
+    "gpt_label": "anger"
+  },
+  {
+    "id": "test_610_2",
+    "gpt_label": "misunderstanding"
+  },
+  {
+    "id": "test_305_13",
+    "gpt_label": "Chloe's surprise at Isaac's DJing in Philadelphia caused her to relax and say \"Great."
+  },
+  {
+    "id": "test_317_2",
+    "gpt_label": "Phoebe explained her plan with Joey and the note to Rachel, which triggered joy."
+  },
+  {
+    "id": "test_422_7",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_990_0",
+    "gpt_label": "Joy is expressed due to the social interaction where Chandler encourages Joey to marry, which Joey finds amusing and supportive."
+  },
+  {
+    "id": "test_498_0",
+    "gpt_label": "Monica is expressing joy because she is surprised by Chandler Bing's reaction to her joke about the picture, which implies he is joking about the couple's marriage despite the absurdity of the image."
+  },
+  {
+    "id": "test_17_12",
+    "gpt_label": "The speaker is disgusted by a joke about a doctor's job that was based on a misunderstanding of the speaker's own background."
+  },
+  {
+    "id": "test_819_7",
+    "gpt_label": "Monica was surprised by Chandler's admission of having lost, which triggered her joy."
+  },
+  {
+    "id": "test_673_4",
+    "gpt_label": "Russell is expressing joy because he is surprised that his client, Rachel, is already divorced and has already been taken care of, prompting him to ask for forms to fill out and witness testimony."
+  },
+  {
+    "id": "test_92_0",
+    "gpt_label": "Phoebe's frustration at being asked for a present while she is exhausted and feeling unappreciated caused her anger."
+  },
+  {
+    "id": "test_405_6",
+    "gpt_label": "Joy is expressed due to the specific conversational trigger of Chandler offering Ross the opportunity to write a joke about orbiting the moon."
+  },
+  {
+    "id": "test_493_0",
+    "gpt_label": "Rachel's repeated use of \"Oh my God\" and \"Oh my God!!\" in response to Monica's questions about sex and the other way to shut a man up indicates a sudden, intense realization of her own vulnerability and the danger of her own behavior, causing her to express deep sadness."
+  },
+  {
+    "id": "test_297_4",
+    "gpt_label": "Monica's enthusiastic greeting and immediate invitation to let Phoebe in directly triggered Phoebe's joy."
+  },
+  {
+    "id": "test_480_3",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_477_11",
+    "gpt_label": "Chandler asked for his turkey burger, which was the specific trigger for his joy, as he was surprised by Monica's previous comment about other fish in the sea."
+  },
+  {
+    "id": "test_888_19",
+    "gpt_label": "Joy is caused by Joey's recognition of Ross's vulnerability and his plan to exploit it."
+  },
+  {
+    "id": "test_441_3",
+    "gpt_label": "Monica's embarrassment over the spilled wine on Ross's shirt triggered her joy."
+  },
+  {
+    "id": "test_738_3",
+    "gpt_label": "The cause is the surprise and disbelief triggered by Monica's revelation that her parents were selling the house without informing her."
+  },
+  {
+    "id": "test_937_4",
+    "gpt_label": "The cause is the social interaction of the group gathering to discuss the discovery of hydrosaurids."
+  },
+  {
+    "id": "test_144_0",
+    "gpt_label": "Monica is angry because Ross made a joke about her brother fighting her whole family and not her, which she interpreted as a personal insult."
+  },
+  {
+    "id": "test_776_7",
+    "gpt_label": "Joy was expressed due to the surprise that Monica had put her stuff in Rachel's room and Rachel had put her stuff in Phoebe's room."
+  },
+  {
+    "id": "test_58_3",
+    "gpt_label": "Monica was happy because Chandler had nothing to do."
+  },
+  {
+    "id": "test_921_5",
+    "gpt_label": "The speaker is expressing sadness because of the sudden realization that the woman is wearing different clothes than she expected, which triggers a fear of losing the person."
+  },
+  {
+    "id": "test_31_2",
+    "gpt_label": "Joey's surprise is triggered by the dry cleaner's remark about Matt Lauer's clothes not being cleaned yet, which implies the tape is not ready."
+  },
+  {
+    "id": "test_840_13",
+    "gpt_label": "Phoebe expresses joy because she is surprised that her friend Paolo made a pass at her, which she previously thought was unfair."
+  },
+  {
+    "id": "test_464_9",
+    "gpt_label": "Chandler jokes about being a grandmother to make Rachel laugh."
+  },
+  {
+    "id": "test_232_14",
+    "gpt_label": "Rachel is expressing joy because she is surprised that Dr. Franzblau is not present at the important day, which she finds amusing."
+  },
+  {
+    "id": "test_387_0",
+    "gpt_label": "The emotion is expressed due to the situation described in the dialogue."
+  },
+  {
+    "id": "test_444_6",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_295_7",
+    "gpt_label": "Joey's repeated accusation of being mistaken and his subsequent statement that he did something terrible to her caused the anger."
+  },
+  {
+    "id": "test_45_1",
+    "gpt_label": "Chandler is being rude to Joey because he is using a ridiculous name for him."
+  },
+  {
+    "id": "test_827_1",
+    "gpt_label": "The target utterance is a direct response to Monica's comment about the waxing leg product, which triggered her delight and joy."
+  },
+  {
+    "id": "test_874_7",
+    "gpt_label": "Joey was surprised by Rachel's comment about other bags being less controversial, which caused him to feel sad."
+  },
+  {
+    "id": "test_853_13",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_317_10",
+    "gpt_label": "Joey told Phoebe he could cancel plans with friends if there was a possibility for sex, which made Phoebe angry."
+  },
+  {
+    "id": "test_546_6",
+    "gpt_label": "Rachel was surprised by the teacher's joke about empty yoghurt containers and the teacher's comment that the teacher could be her, causing her to laugh and express joy."
+  },
+  {
+    "id": "test_244_3",
+    "gpt_label": "Rachel was afraid because Ross had told her to get over herself and then had told her to have sex with Joey, causing her to feel she had been told to do something inappropriate."
+  },
+  {
+    "id": "test_613_10",
+    "gpt_label": "Phoebe's anger stems from a misunderstanding that she is burning her own house in hell because she spent two days trying to figure out a recipe she found in her cupboard."
+  },
+  {
+    "id": "test_893_13",
+    "gpt_label": "Joey took Monica's agreement to mean she approved."
+  },
+  {
+    "id": "test_762_4",
+    "gpt_label": "Joey's joy stems from the humorous and slightly absurd situation where he is wearing everything he owns while being told to not do anything, leading to a self-deprecating joke about lunges."
+  },
+  {
+    "id": "test_533_3",
+    "gpt_label": "Rachel's joy stems from the specific conversational trigger of her assistant Betty's early breakfast, which she interprets as a sad event that justifies her plan to distract Rachel."
+  },
+  {
+    "id": "test_210_0",
+    "gpt_label": "Richard is angry because he was told to cut the scene and then told to soak him, which he interpreted as a cruel joke or a cruel joke."
+  },
+  {
+    "id": "test_573_1",
+    "gpt_label": "Rachel is delighted because Ross has been kicked by the girls."
+  },
+  {
+    "id": "test_333_2",
+    "gpt_label": "Surprise because Joey didn't expect Dr. Geller to have a nickname."
+  },
+  {
+    "id": "test_571_15",
+    "gpt_label": "Joey's repeated use of \"buddy\" and \"never gonna make it\" creates a hostile social interaction that triggers Joey's anger."
+  },
+  {
+    "id": "test_739_12",
+    "gpt_label": "Joey was surprised by his hand twin's comment about the lack of the chorus, leading to a joyful reaction."
+  },
+  {
+    "id": "test_301_3",
+    "gpt_label": "Barry's direct offer of a second chance and his subsequent statement that he will be right there for her to hug him are the concrete conversational triggers that caused her joy."
+  },
+  {
+    "id": "test_245_0",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_338_12",
+    "gpt_label": "Joy"
+  },
+  {
+    "id": "test_577_0",
+    "gpt_label": "The student's reference to the actor's specific physical actions and the joke about the \"fishhook in my eyebrow\" triggered the student's joy."
+  },
+  {
+    "id": "test_492_1",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_6_17",
+    "gpt_label": "Surprise at Chandler's realization that the kangaroo was a mistake and the fireman was sleeping."
+  },
+  {
+    "id": "test_482_4",
+    "gpt_label": "The Fireman's statement that the button is under the plastic cover caused Phoebe to laugh and say \"ohh, god!"
+  },
+  {
+    "id": "test_884_13",
+    "gpt_label": "Chandler is angry because Joey explicitly stated that Kathy is not fulfilling his emotional needs, which triggered his anger."
+  },
+  {
+    "id": "test_760_0",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_287_10",
+    "gpt_label": "Joey's statement that she is \"needy\" and \"vulnerable\" while Chandler calls her \"pathetic mess\" and \"needy\" caused the target utterance."
+  },
+  {
+    "id": "test_40_5",
+    "gpt_label": "Joy was caused by Joey's acceptance of the irony that Monica's phone calls were actually a mistake, which led to Chandler's joke about the video camera and the subsequent food poisoning pun."
+  },
+  {
+    "id": "test_93_5",
+    "gpt_label": "Joey's surprise stems from the sudden realization that his previous claim of having a hole was a lie, leading to a shock reaction."
+  },
+  {
+    "id": "test_70_17",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_211_2",
+    "gpt_label": "The Dry Cleaner is angry because Phoebe interrupted him by calling Joey, causing him to feel insulted and threatened by his wife."
+  },
+  {
+    "id": "test_866_6",
+    "gpt_label": "Ross finds the perfect wedding plan perfect despite the rain and lack of a date."
+  },
+  {
+    "id": "test_69_5",
+    "gpt_label": "Joy"
+  },
+  {
+    "id": "test_520_3",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_812_3",
+    "gpt_label": "Monica's surprise at the contrast between her previous statement and Chandler's response to the earrings caused her to laugh and express joy."
+  },
+  {
+    "id": "test_597_7",
+    "gpt_label": "Chandler joked about being \"dead inside\" and \"up at the altar\" to make Monica feel warm and happy."
+  },
+  {
+    "id": "test_420_7",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_601_3",
+    "gpt_label": "Rachel's joy is triggered by Monica's comment about George's baby, which she interprets as a joke or a playful reference to the towel."
+  },
+  {
+    "id": "test_870_0",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_48_4",
+    "gpt_label": "Joey is expressing joy because he and Ross have made up."
+  },
+  {
+    "id": "test_274_0",
+    "gpt_label": "Joey's sudden realization that the ring is gone and the stripper is gone caused the surprise."
+  },
+  {
+    "id": "test_389_3",
+    "gpt_label": "Joey's reaction to the description of his mom falling asleep on his tummy and purring is triggered by the specific event and remark, leading to his joy."
+  },
+  {
+    "id": "test_383_9",
+    "gpt_label": "Joey felt a sudden realization that his previous statement about bugs was a joke, leading to a sudden, intense emotional reaction."
+  },
+  {
+    "id": "test_649_18",
+    "gpt_label": "Rachel is disgusted by Joey's attempt to ruin the date because Joey is trying to make her feel bad about her own morning sickness."
+  },
+  {
+    "id": "test_349_8",
+    "gpt_label": "Ross asked Phoebe what happened after she explained the oil accident and divorce ban, causing her surprise."
+  },
+  {
+    "id": "test_839_11",
+    "gpt_label": "Phoebe felt disgusted by Ursula's use of her name, which she had previously mocked as a \"twin staff\" seller."
+  },
+  {
+    "id": "test_123_10",
+    "gpt_label": "Surprise because Monica heard Monica say she was too sweet, which contradicted the previous statement that she was incompetent."
+  },
+  {
+    "id": "test_66_11",
+    "gpt_label": "Monica's statement of needing to live in a land where people can spill, combined with Phoebe's surprise and correction about the specific cushion, caused Phoebe's joy."
+  },
+  {
+    "id": "test_892_7",
+    "gpt_label": "Joy is caused by Chandler's explicit confirmation of Joey's claim that he is a Vice President of a company doing data reconfiguration, which directly triggered Monica's anticipation of reading the newspaper."
+  },
+  {
+    "id": "test_299_0",
+    "gpt_label": "Joey's surprise stems from the sudden realization that he cannot fit in the storage compartment, which directly contradicts his previous statement that he could."
+  },
+  {
+    "id": "test_217_6",
+    "gpt_label": "Ross is expressing fear that Rachel is drunk and likely to make him do something stupid, prompting him to ask if they had sex."
+  },
+  {
+    "id": "test_43_5",
+    "gpt_label": "Monica is expressing joy because she is surprised to hear Rachel's comment about dropping a box of shampoo and shampoo products, which she interprets as a joke or a harmless incident."
+  },
+  {
+    "id": "test_482_16",
+    "gpt_label": "The fireman's joke about wrapping the alarm in a blanket with a specific property name caused the surprise."
+  },
+  {
+    "id": "test_182_5",
+    "gpt_label": "Joy is expressed due to the social interaction where Phoebe's friend donated trash and the speaker's friend shouted \"help!"
+  },
+  {
+    "id": "test_352_4",
+    "gpt_label": "Chandler was surprised by his friend's admission of knowing the time despite looking at the weather, which triggered his joy."
+  },
+  {
+    "id": "test_500_1",
+    "gpt_label": "Joey was happy to hear Chandler apologize for his mistake."
+  },
+  {
+    "id": "test_206_0",
+    "gpt_label": "Joyful reaction to a humorous and exaggerated description of a physical mishap involving a dropper."
+  },
+  {
+    "id": "test_2_4",
+    "gpt_label": "chandler's surprise was that Monica had been in the bathroom for half an hour."
+  },
+  {
+    "id": "test_724_1",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_671_0",
+    "gpt_label": "Joey is expressing joy because he is being told to write out the words phonetically for the artist, which he finds amusing and surprising."
+  },
+  {
+    "id": "test_637_9",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_435_5",
+    "gpt_label": "The target utterance is a direct response to the father's question about serving food on a sharp stick, indicating the speaker is amused by the absurdity of the scenario."
+  },
+  {
+    "id": "test_686_8",
+    "gpt_label": "Rachel's direct, enthusiastic response to Monica's statement about her grandmother's safety and the taxi ride triggered Monica's joy."
+  },
+  {
+    "id": "test_548_5",
+    "gpt_label": "Chandler is angry because Monica is refusing to let him use the adjoining rooms, causing him to feel trapped and insulted."
+  },
+  {
+    "id": "test_530_19",
+    "gpt_label": "Joy"
+  },
+  {
+    "id": "test_526_4",
+    "gpt_label": "Isabella dismissed Ross's flattery as a mistake, causing Ross to express joy by correcting her."
+  },
+  {
+    "id": "test_852_8",
+    "gpt_label": "The speaker is expressing sadness due to the speaker's own drunkenness and the speaker's own drunkenness."
+  },
+  {
+    "id": "test_836_11",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_215_4",
+    "gpt_label": "Joy, as phoebe expresses relief that david has left the lab and agrees to leave, she is happy to hear david's reassurance that he won't say the unwanted words."
+  },
+  {
+    "id": "test_895_2",
+    "gpt_label": "Joey is angry because he believes Mr. Treeger is lying about the gas leak and the explosion, leading to a confrontation over the key."
+  },
+  {
+    "id": "test_368_0",
+    "gpt_label": "The speaker regretted not attending a private spacecamp event and expressed hope that future events could compensate for the missed opportunity."
+  },
+  {
+    "id": "test_602_2",
+    "gpt_label": "Monica's statement of great meeting Bob was triggered by Angela's comment about his emotional age, which she found surprising and amusing, leading to her joy."
+  },
+  {
+    "id": "test_301_14",
+    "gpt_label": "Fear for the loss of her job and marriage to the devil"
+  },
+  {
+    "id": "test_2_10",
+    "gpt_label": "Chandler is expressing joy because Monica is jokingly suggesting he pick a roommate, which he interprets as a joke."
+  },
+  {
+    "id": "test_175_9",
+    "gpt_label": "Rachel is angry because she was told to tag him but he denied it."
+  },
+  {
+    "id": "test_526_20",
+    "gpt_label": "Ross is upset because Isabella has already bumped him for a friend, causing him to feel rejected despite his own list of five famous people."
+  },
+  {
+    "id": "test_466_12",
+    "gpt_label": "Ross is angry because he cannot accept the joke that he is rubber and the receptionist is treating him like a glue stick."
+  },
+  {
+    "id": "test_936_20",
+    "gpt_label": "Rachel felt betrayed and angry because Phoebe lied about her love for Ross and claimed she was going to London, which made Rachel feel she had to tell him how she felt and that he deserved to know."
+  },
+  {
+    "id": "test_34_15",
+    "gpt_label": "Rachel expresses anger at Monica's repeated refusal to accept her own 30-year-old virgin status and her insistence on strict rules, which she perceives as a violation of her own personal boundaries."
+  },
+  {
+    "id": "test_933_15",
+    "gpt_label": "Joey is upset because Monica and Rachel are refusing to let him work there, causing him to feel rejected and lonely."
+  },
+  {
+    "id": "test_232_17",
+    "gpt_label": "Chandler's joke about the parachute being a knapsack caused the joy in the target utterance."
+  },
+  {
+    "id": "test_83_1",
+    "gpt_label": "Joey's surprise stems from the sudden, unprovoked accusation that Charlton Heston is Kurt Douglas, a direct reference to a famous movie character that triggered a moment of disbelief and shock."
+  },
+  {
+    "id": "test_296_4",
+    "gpt_label": "Susan's greeting and the mention of Dr. Oberman's support triggered joy in Ross."
+  },
+  {
+    "id": "test_983_7",
+    "gpt_label": "anger"
+  },
+  {
+    "id": "test_939_18",
+    "gpt_label": "Rachel's surprise was triggered by the sudden revelation that phoebe had just told Ross she was engaged, which made Rachel feel betrayed and confused."
+  },
+  {
+    "id": "test_562_0",
+    "gpt_label": "Joy is expressed due to the situation described in the dialogue."
+  },
+  {
+    "id": "test_511_0",
+    "gpt_label": "Rachel's emotional distress stems from her inability to perform the task she was asked to do, leading to a conflict over her inability to complete the work."
+  },
+  {
+    "id": "test_342_3",
+    "gpt_label": "The speaker is expressing joy because of a misunderstanding about the game mechanics, where the speaker claims they must choose Mr. Baker but the speaker chooses the gimmie card, leading to the speaker's frustration and the speaker's subsequent amusement."
+  },
+  {
+    "id": "test_622_7",
+    "gpt_label": "Rachel is expressing joy because she is surprised to learn that her friend Phoebe is carrying triplets, which explains the sudden shift in her tone and the specific details she is recounting."
+  },
+  {
+    "id": "test_113_13",
+    "gpt_label": "Joey misunderstood Monica as a dropper, leading to a sudden realization that the game is a three-person game, which caused her anger."
+  },
+  {
+    "id": "test_562_8",
+    "gpt_label": "Monica is expressing joy because of the situation described in the dialogue."
+  },
+  {
+    "id": "test_236_0",
+    "gpt_label": "Joey's repeated \"mmmm\" and \"Good\" indicate he was pleasantly surprised by the positive response to his previous question, leading to a smile and a happy expression."
+  },
+  {
+    "id": "test_56_1",
+    "gpt_label": "Joy"
+  },
+  {
+    "id": "test_874_12",
+    "gpt_label": "Rachel was surprised by Joey's repeated denial that the bag was a problem, leading to her emotional outburst."
+  },
+  {
+    "id": "test_202_1",
+    "gpt_label": "Rachel: Hey!"
+  },
+  {
+    "id": "test_189_8",
+    "gpt_label": "Chandler is angry because Joey suggested changing the abbey's name to \"Westminster Abbey,\" which he finds offensive."
+  },
+  {
+    "id": "test_793_1",
+    "gpt_label": "Joey: The bigger half."
+  },
+  {
+    "id": "test_175_12",
+    "gpt_label": "Rachel is angry because she believes the contracts were never sent to Milan and she is upset that Tag is denying this fact."
+  },
+  {
+    "id": "test_842_7",
+    "gpt_label": "Rachel was upset because Phoebe had insulted her by calling her new girlfriend, which caused her to lose her mother to suicide."
+  },
+  {
+    "id": "test_360_0",
+    "gpt_label": "Monica expresses sadness because Ross is jokingly suggesting she stay for one song, which she finds rude and makes her feel unable to enjoy the event."
+  },
+  {
+    "id": "test_273_9",
+    "gpt_label": "Joey's surprise stems from realizing Phoebe's previous statement was a lie, as Chandler had previously told her about the ring rejection and Ross's upset."
+  },
+  {
+    "id": "test_654_5",
+    "gpt_label": "Monica is expressing sadness because she is being told she is going to lose her job and is being mocked for being a \"person who needs to fluff the pillows and pay the bills."
+  },
+  {
+    "id": "test_83_7",
+    "gpt_label": "Monica was upset that Chandler lied about being alone in the storage room and claimed he fooled around with Joey's sister."
+  },
+  {
+    "id": "test_99_14",
+    "gpt_label": "Cassie is happy to meet Chandler because she is surprised he is being friendly to her."
+  },
+  {
+    "id": "test_950_0",
+    "gpt_label": "Chandler's sudden revelation of his own leather pants being a loser while Monica mocked him as a cowboy caused her surprise."
+  },
+  {
+    "id": "test_614_4",
+    "gpt_label": "Rachel agreed to quit and was told by Nancy that she could help each other out by getting patches, which triggered her joy."
+  },
+  {
+    "id": "test_663_8",
+    "gpt_label": "Joey was surprised to hear Monica's comment about being the hottest, which triggered his joy."
+  },
+  {
+    "id": "test_941_11",
+    "gpt_label": "Julio is expressing joy because he is writing an epic poem about a child laughing."
+  },
+  {
+    "id": "test_450_22",
+    "gpt_label": "Phoebe's statement expresses joy because she is surprised by her partner's sensitive nature and the fact that he has easy access to charcoal drawings, which she finds amusing and unexpected."
+  },
+  {
+    "id": "test_474_4",
+    "gpt_label": "Rachel was upset because Monica lied about having thrown a bridal shower and invited Phoebe, causing Rachel to feel cheated and sad."
+  },
+  {
+    "id": "test_860_13",
+    "gpt_label": "She expected him to write porn for kids, but he wrote erotic novels for children, causing her shock."
+  },
+  {
+    "id": "test_354_4",
+    "gpt_label": "Chandler told Monica he was sweeping and told Ross he never knew, causing joy."
+  },
+  {
+    "id": "test_422_3",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_776_5",
+    "gpt_label": "Monica's statement of having been the next caller five hours ago and her subsequent comment that she must be going crazy are concrete conversational triggers that caused the target utterance's joy."
+  },
+  {
+    "id": "test_237_7",
+    "gpt_label": "Surprise at Monica's misinterpretation of his intentions and her subsequent misunderstanding of his poem's subject."
+  },
+  {
+    "id": "test_204_12",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_914_1",
+    "gpt_label": "Rachel is surprised by Monica's joke about \"tiki death punch\" because Monica is jokingly implying she is drunk."
+  },
+  {
+    "id": "test_733_3",
+    "gpt_label": "Rachel: Ross, thank you. Hey, do you guys wanna go see a movie?"
+  },
+  {
+    "id": "test_843_10",
+    "gpt_label": "Rachel's surprise was triggered by Monica's repeated, contradictory claims that her parents would pay for the wedding, which contradicted Chandler's earlier statement that she was saving money for her divorce."
+  },
+  {
+    "id": "test_1_0",
+    "gpt_label": "Joey's surprise was triggered by Rachel's admission that she actually didn't know Rachel, which contradicted his assumption that she was referring to the waitress."
+  },
+  {
+    "id": "test_877_2",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_545_9",
+    "gpt_label": "Rachel is expressing sadness because she feels the absurdity of the absurdity, as Chandler's joke about an 80-foot inflatable dog over the city has caused her to leave the conversation abruptly."
+  },
+  {
+    "id": "test_440_1",
+    "gpt_label": "Monica expresses joy because she is surprised by Rachel's humorous and suggestive comments about her clothing and the lack of a sweater, which she finds amusing despite the previous context of a ritual."
+  },
+  {
+    "id": "test_376_0",
+    "gpt_label": "Joey is expressing joy because he feels good and is reacting to Phoebe's compliment about his manly and slutty nature."
+  },
+  {
+    "id": "test_337_7",
+    "gpt_label": "The target utterance expresses surprise because the speaker learned that the disposable cameras were no longer present at the location, which contradicted the previous statement about them being there."
+  },
+  {
+    "id": "test_222_3",
+    "gpt_label": "Monica's polite refusal to attend the wedding due to the man's inappropriate behavior caused Doug's joy."
+  },
+  {
+    "id": "test_338_16",
+    "gpt_label": "Joy was expressed because Mrs. Burgin mentioned she was working in fashion and wearing a dress in Milan, which resonated with Rachel's previous statement about her job."
+  },
+  {
+    "id": "test_95_2",
+    "gpt_label": "Rachel is expressing joy because Joey's playful and slightly dismissive response to her statement about the male nurses is perceived as a joke or a playful challenge, which she finds amusing."
+  },
+  {
+    "id": "test_84_3",
+    "gpt_label": "Phoebe is angry because she feels rejected and disrespected by Rachel, who is dismissive of her feelings and refuses to acknowledge her pain."
+  },
+  {
+    "id": "test_457_10",
+    "gpt_label": "Bobby's reaction to Rachel's question about his age and lack of stupidity caused her surprise."
+  },
+  {
+    "id": "test_450_17",
+    "gpt_label": "Phoebe's statement of her own sensitivity and artistic background triggered her joy, as she shared a personal anecdote about her father's journal and charcoal drawings."
+  },
+  {
+    "id": "test_195_6",
+    "gpt_label": "Monica expressed joy by acknowledging Chandler's kindness and appreciation for his actions, despite the previous context suggesting Monica was angry."
+  },
+  {
+    "id": "test_189_7",
+    "gpt_label": "Joey's surprise was triggered by Chandler's explicit, provocative remark about changing the abbey's name, which implied a personal attack on the location."
+  },
+  {
+    "id": "test_900_5",
+    "gpt_label": "mischa complimented her eyes, causing her to express joy."
+  },
+  {
+    "id": "test_383_10",
+    "gpt_label": "Joey was surprised by Rachel's comment about his sisters' pregnancy and the \"weird feeling in the book,\" which triggered his reaction to the \"crushing bones\" joke."
+  },
+  {
+    "id": "test_659_10",
+    "gpt_label": "He was delighted that Carol was pregnant and sad, prompting him to invite her over to join them."
+  },
+  {
+    "id": "test_317_0",
+    "gpt_label": "Surprise at Phoebe's choice of name and the note she left for Joseph Francis."
+  },
+  {
+    "id": "test_365_7",
+    "gpt_label": "Rachel's request for a message was a direct social interaction that triggered her joy, as the flight attendant's response confirmed the message was received and she was happy to see her friend."
+  },
+  {
+    "id": "test_626_6",
+    "gpt_label": "Joey is expressing joy because he is being told to stop thanking Monica for her help, which is a social interaction causing his relief."
+  },
+  {
+    "id": "test_337_4",
+    "gpt_label": "Ross was surprised to learn Monica had been in the hotel and was looking for the cameras, which made him feel happy."
+  },
+  {
+    "id": "test_589_8",
+    "gpt_label": "Earl's utterance is a direct response to Phoebe's statement that the universe cares, causing him to express joy."
+  },
+  {
+    "id": "test_758_3",
+    "gpt_label": "Frank's repeated \"ow!\" and \"y'know\" are a concrete trigger for anger because he perceives the girl's action as a personal insult, leading to a defensive reaction."
+  },
+  {
+    "id": "test_730_3",
+    "gpt_label": "Joy"
+  },
+  {
+    "id": "test_4_6",
+    "gpt_label": "Disgust"
+  },
+  {
+    "id": "test_978_7",
+    "gpt_label": "Rachel is expressing sadness because she was told to take her boyfriend to a bar and kiss him, which caused her to feel trapped and upset."
+  },
+  {
+    "id": "test_526_17",
+    "gpt_label": "Ross is upset because he was bumped out of the list of five famous people by his friend Chandler due to Ross's international status, which he considers flattery."
+  },
+  {
+    "id": "test_292_3",
+    "gpt_label": "Joy because Earl was surprised to hear everyone else was also talking about killing himself."
+  },
+  {
+    "id": "test_572_13",
+    "gpt_label": "Joy is expressed because Ross agrees with Rachel's statement that he is ignoring her."
+  },
+  {
+    "id": "test_26_8",
+    "gpt_label": "The casting director's statement that the actors have different looks and will be cast with different partners caused the joy."
+  },
+  {
+    "id": "test_908_0",
+    "gpt_label": "She was afraid because she was told to get out of the house and the speaker was trying to explain a bizarre comet to her."
+  },
+  {
+    "id": "test_77_1",
+    "gpt_label": "Rachel is expressing joy because she is surprised to learn her name is \"baby girl green\" after being told she is not yet married."
+  },
+  {
+    "id": "test_377_0",
+    "gpt_label": "The speaker is excited to announce a new teaching opportunity at a prestigious university, which elicits a strong sense of accomplishment and pride."
+  },
+  {
+    "id": "test_900_4",
+    "gpt_label": "Misunderstanding that the city is her home caused her to say \"dumb what i said\" and \"don't tell him i said that,\" leading to a sudden burst of joy."
+  },
+  {
+    "id": "test_887_2",
+    "gpt_label": "Ross is happy that the instructor admits he was married to one of the women he attacked."
+  },
+  {
+    "id": "test_43_1",
+    "gpt_label": "Rachel was happy that Monica asked about Ross's dropped box of shampoo, which she had just thrown away."
+  },
+  {
+    "id": "test_510_2",
+    "gpt_label": "Ross explained a joke about dogs and their jet lag to Kristin, causing her to laugh and ask who they are."
+  },
+  {
+    "id": "test_707_3",
+    "gpt_label": "Phoebe saw Bob's comment about complaints and moved to a less high-profile spot, causing her joy."
+  },
+  {
+    "id": "test_917_4",
+    "gpt_label": "chandler: \"Really?\" was a direct question about the taste of the mozzarella sticks, causing Joey's surprise."
+  },
+  {
+    "id": "test_797_3",
+    "gpt_label": "Fake Monica: I'm not too bad. Fortunately, blue's my colour. How-how did you know I was here?"
+  },
+  {
+    "id": "test_153_4",
+    "gpt_label": "Joey is expressing fear of commitment due to the specific scenario of being told not to commit to more than one girl in a car."
+  },
+  {
+    "id": "test_630_13",
+    "gpt_label": "Joey's statement about teaching fire school and the specific incident with candles triggered a surprise and disappointment, leading to his emotional reaction."
+  },
+  {
+    "id": "test_320_11",
+    "gpt_label": "Monica's comment about the other two women in the morning and Chandler's admission that he was lying there with friends caused the sadness."
+  },
+  {
+    "id": "test_205_4",
+    "gpt_label": "The fireman's joke about the truck and bell caused the joy."
+  },
+  {
+    "id": "test_969_6",
+    "gpt_label": "Joey is expressing joy because he feels he can get the game tickets and invite the player, which is a concrete conversational trigger for his reaction."
+  },
+  {
+    "id": "test_262_2",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_643_2",
+    "gpt_label": "Disgust"
+  },
+  {
+    "id": "test_973_12",
+    "gpt_label": "The speaker is expressing joy at the beauty of the waterfalls and babbling brook described in the dialogue."
+  },
+  {
+    "id": "test_215_8",
+    "gpt_label": "David's statement that he must leave and his subsequent comment that he \"do though\" (meaning he does) caused Phoebe to repeat \"you're right\" and \"you're right\" while expressing sadness."
+  },
+  {
+    "id": "test_49_10",
+    "gpt_label": "Joy because of Chandler's humorous and slightly confusing explanation about Dana's college name."
+  },
+  {
+    "id": "test_616_1",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_860_1",
+    "gpt_label": "Disgust caused by the explicit and inappropriate reference to her breasts and the subsequent dismissal of her sexual identity."
+  },
+  {
+    "id": "test_615_2",
+    "gpt_label": "All: Nooo.."
+  },
+  {
+    "id": "test_564_0",
+    "gpt_label": "Rachel felt a sudden, unexpected shock upon learning that Joshua had asked her out, causing her to react with disbelief and joy."
+  },
+  {
+    "id": "test_350_7",
+    "gpt_label": "Monica is expressing joy because Chandler's positive remark about the cotton and the sale of the item, combined with the unexpected mention of a nuclear device, created a humorous and unexpected contrast that made her feel pleased despite the absurdity."
+  },
+  {
+    "id": "test_253_0",
+    "gpt_label": "Chandler's surprise at the unexpected nature of the situation and his assumption that everything will be fine caused his joy."
+  },
+  {
+    "id": "test_361_10",
+    "gpt_label": "The target utterance is a direct response to the speaker's comment about Isabella Roselini being too international and never around, expressing surprise and amusement at the absurdity of the situation."
+  },
+  {
+    "id": "test_801_3",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_594_1",
+    "gpt_label": "Joey lost his job and is now in a coma, causing him to express sadness at being told to help him."
+  },
+  {
+    "id": "test_338_0",
+    "gpt_label": "Joshua was surprised by Rachel's explanation of the dress's origin and the job description, which triggered a joyful reaction."
+  },
+  {
+    "id": "test_474_9",
+    "gpt_label": "Rachel was upset because Monica lied about the bridal shower and shower being ruined, causing Rachel to feel cheated and sad."
+  },
+  {
+    "id": "test_131_3",
+    "gpt_label": "Rachel was happy because she had seen the baby bump."
+  },
+  {
+    "id": "test_584_5",
+    "gpt_label": "The target utterance expresses joy because the speaker is surprised by the grandmother's engagement ring and the request to give it to Rachel, which is a social interaction that triggered the speaker's reaction."
+  },
+  {
+    "id": "test_251_5",
+    "gpt_label": "Rachel is expressing joy because she is being asked to help her brother with a difficult task involving a brush."
+  },
+  {
+    "id": "test_95_7",
+    "gpt_label": "Rachel's surprise is triggered by Monica's repeated, confusing remarks about the male nurses and Ross, which she interprets as Monica's own behavior rather than a factual statement."
+  },
+  {
+    "id": "test_225_1",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_759_5",
+    "gpt_label": "Chandler is angry because Janice made a rude comment about his friends being sophisticated and then asked him to be the \"biggest jerk\" or \"pathetic\" person, causing him to apologize and express frustration."
+  },
+  {
+    "id": "test_519_2",
+    "gpt_label": "Monica expresses joy due to the specific conversational trigger of Chandler's direct correction and playful correction of her previous statement about sex and sleep."
+  },
+  {
+    "id": "test_557_7",
+    "gpt_label": "Rachel is angry because she feels insulted and rejected by Ross, who dismissed her as a \"horny bitch\" and mocked her identity."
+  },
+  {
+    "id": "test_577_6",
+    "gpt_label": "The student's sadness is caused by the student's attempt to divide 232 by 13, which is a nonsensical mathematical operation that leads to a nonsensical result."
+  },
+  {
+    "id": "test_69_4",
+    "gpt_label": "Phoebe expressed sadness because Chandler's blunt refusal to give her a second drink and the subsequent rude comment about the hug made her feel rejected and hurt."
+  },
+  {
+    "id": "test_265_3",
+    "gpt_label": "Monica's surprise is triggered by the sudden revelation that Clark stood her up, which contradicts her earlier statement that he might still show up."
+  },
+  {
+    "id": "test_493_4",
+    "gpt_label": "Rachel's surprise was triggered by Monica's admission that she had never used the other method of shutting a man up."
+  },
+  {
+    "id": "test_946_1",
+    "gpt_label": "Monica's surprise was triggered by Monica's explicit statement that Phoebe had shouted so loudly, which she had previously denied."
+  },
+  {
+    "id": "test_94_1",
+    "gpt_label": "Joanna's joy stems from the specific conversational trigger of her promise to make Rachel a \"assistant buyer\" and the subsequent promise to create an \"expense account\" and \"raise effective tomorrow."
+  },
+  {
+    "id": "test_981_3",
+    "gpt_label": "Ross was upset because Rachel kissed him, causing him to feel sad."
+  },
+  {
+    "id": "test_640_7",
+    "gpt_label": "Mrs. Lynch noticed that Rachel was trusted with a lot of important responsibilities, which made her feel proud and happy."
+  },
+  {
+    "id": "test_202_2",
+    "gpt_label": "Chandler's statement of a specific, concrete event (protecting the babies from a tornado) triggered a surprise and disappointment in Monica, leading to her exclamation \"what happened here?!\"."
+  },
+  {
+    "id": "test_913_4",
+    "gpt_label": "Joey is angry because he feels cheated by Chandler's refusal to play for the next 30 minutes and his insistence on writing five pages, which he perceives as a violation of his schedule."
+  },
+  {
+    "id": "test_32_5",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_428_6",
+    "gpt_label": "anger"
+  },
+  {
+    "id": "test_767_10",
+    "gpt_label": "Rachel feels stupid and angry because she feels she cannot do her own laundry, leading to a confrontation about her inability to perform."
+  },
+  {
+    "id": "test_590_4",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_253_7",
+    "gpt_label": "Drew's surprise is triggered by Chandler's explicit statement that Rachel is free, which contradicts Drew's earlier refusal to be set up."
+  },
+  {
+    "id": "test_205_5",
+    "gpt_label": "Monica was happy because she heard the firemen were nice and the truck was being brought."
+  },
+  {
+    "id": "test_404_17",
+    "gpt_label": "Joy was expressed because Joey found joy in the possibility that Janine was hot."
+  },
+  {
+    "id": "test_102_9",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_584_4",
+    "gpt_label": "Joy caused by the social interaction of Ross and Mrs. Geller agreeing to marry each other."
+  },
+  {
+    "id": "test_204_7",
+    "gpt_label": "anger"
+  },
+  {
+    "id": "test_493_8",
+    "gpt_label": "Rachel's joy is caused by Monica's direct, clear, and specific explanation of her previous statement, which resolved a misunderstanding about the nature of the conversation."
+  },
+  {
+    "id": "test_858_5",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_297_9",
+    "gpt_label": "Monica's immediate request to hold on and her subsequent request to let her in immediately caused Phoebe's joy."
+  },
+  {
+    "id": "test_949_4",
+    "gpt_label": "The target utterance is a direct response to the waiter's statement about the pharmaceutical convention, causing the speaker to express sadness."
+  },
+  {
+    "id": "test_125_20",
+    "gpt_label": "The target utterance is a direct response to the producer's announcement that the show was canceled, causing the speaker to express disbelief and sadness."
+  },
+  {
+    "id": "test_671_2",
+    "gpt_label": "Joey is expressing joy because he is surprised by Ross's explanation of the painting's technique and the specific meaning of the phrase \"you're gonna get eaten by a bear\"."
+  },
+  {
+    "id": "test_594_3",
+    "gpt_label": "Joey lost his job and is now in a coma, causing him to express sadness."
+  },
+  {
+    "id": "test_451_7",
+    "gpt_label": "Monica is angry because she feels cheated and betrayed by Chandler's admission that she agreed to take her in sickness and health."
+  },
+  {
+    "id": "test_849_6",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_311_12",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_965_4",
+    "gpt_label": "Chip asks Monica if she is ready, causing her joy."
+  },
+  {
+    "id": "test_920_1",
+    "gpt_label": "The student's direct observation of the smeared canvas and the subsequent joke about tweezers triggered Joey's surprise."
+  },
+  {
+    "id": "test_256_15",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_86_7",
+    "gpt_label": "Surprise because Rachel is jokingly claiming to smoke marijuana cigarettes while Kim and Ross are genuinely stating they do not."
+  },
+  {
+    "id": "test_801_2",
+    "gpt_label": "Monica's surprise is triggered by Ross's enthusiastic agreement to squeeze her hand, which she immediately rejects with a demand for him to let go."
+  },
+  {
+    "id": "test_834_4",
+    "gpt_label": "The target utterance expresses joy because Monica reveals a specific, concrete memory of a past event (rachel's description of the young woman riding naked on a horse) that Monica had previously dismissed as unlikely, thereby triggering a shared reminiscence."
+  },
+  {
+    "id": "test_144_11",
+    "gpt_label": "Monica is angry because Ross made a joke about her brother fighting her whole family and not her, which caused her to question her own actions and express frustration."
+  },
+  {
+    "id": "test_169_11",
+    "gpt_label": "Surprise because Joey is the father of Rachel's baby."
+  },
+  {
+    "id": "test_366_6",
+    "gpt_label": "Janice is expressing sadness due to the conflict between her claim of having a broken lens and Chandler's subsequent admission that she has had a million breakups, leading to her apology and subsequent distress."
+  },
+  {
+    "id": "test_449_11",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_595_3",
+    "gpt_label": "Monica's comment that the kid took her snack and Chandler's refusal to walk again triggered anger."
+  },
+  {
+    "id": "test_430_4",
+    "gpt_label": "Rachel is shocked by the sudden revelation that Phoebe is the only one who knows about the movie and is being told to hurry, which causes her to ask what was said."
+  },
+  {
+    "id": "test_530_18",
+    "gpt_label": "Phoebe Sr. felt all floopy because her mother told her to tell her father's true story, which made her feel unappreciated."
+  },
+  {
+    "id": "test_639_6",
+    "gpt_label": "Ross is relieved to find the vent open after Phoebe reveals it was a dark vent, leading to his joy."
+  },
+  {
+    "id": "test_912_5",
+    "gpt_label": "Ross was surprised by the sudden and intense physical reaction to the pants burning up, which he had previously dismissed as just the pants on the couch."
+  },
+  {
+    "id": "test_626_9",
+    "gpt_label": "Joy is expressed due to the social interaction where Monica and Joey share a humorous exchange about the weather, leading to Joey's enthusiastic reaction to the lemonade offer."
+  },
+  {
+    "id": "test_611_7",
+    "gpt_label": "Rachel was surprised by Chandler's sudden and enthusiastic reaction to her magic beans, which caused her to stop using the shoe and express relief."
+  },
+  {
+    "id": "test_367_6",
+    "gpt_label": "The emotion is expressed due to the situation described in the dialogue."
+  },
+  {
+    "id": "test_625_18",
+    "gpt_label": "Ross was surprised to hear Joey's offer to borrow money for a date, which triggered his joy."
+  },
+  {
+    "id": "test_429_8",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_319_15",
+    "gpt_label": "Pete's revelation that he wants to be the Ultimate Fighter and his trainer's training ring design caused Monica to express surprise."
+  },
+  {
+    "id": "test_915_5",
+    "gpt_label": "Joy is expressed because Dr. Franzblau agrees with Rachel's statement that the baby is at zero centimeters."
+  },
+  {
+    "id": "test_852_1",
+    "gpt_label": "Phoebe's joy stems from realizing she is the source of the embarrassment she just caused, prompting her to apologize and express her regret."
+  },
+  {
+    "id": "test_948_15",
+    "gpt_label": "Monica's request for a human spleen likely triggered Phoebe's amusement and joy, as the absurdity of the request and the subsequent playful ban on the request created a humorous interaction."
+  },
+  {
+    "id": "test_653_3",
+    "gpt_label": "chandler's promise to Helen about his past action triggered her joy."
+  },
+  {
+    "id": "test_904_0",
+    "gpt_label": "Monica's \"All right\" and subsequent \"I guess Joey was right\" were triggered by the electrician's repeated failures and her own resignation, leading to a shared realization that the job was done, which pleased her."
+  },
+  {
+    "id": "test_926_11",
+    "gpt_label": "Monica's joy was triggered by Chandler's humorous and slightly absurd explanation of her pregnancy, which she found amusing and relatable."
+  },
+  {
+    "id": "test_541_3",
+    "gpt_label": "Carol was surprised by Ross's admission that their sex life was not working."
+  },
+  {
+    "id": "test_321_7",
+    "gpt_label": "eric: Our sex."
+  },
+  {
+    "id": "test_482_12",
+    "gpt_label": "The fireman's remark about wrapping the alarm in a blanket containing a specific property description caused the surprise."
+  },
+  {
+    "id": "test_844_11",
+    "gpt_label": "Anger caused by the tour guide's explicit statement that New York scares him and his family will die."
+  },
+  {
+    "id": "test_41_7",
+    "gpt_label": "Mr. Tribbiani expresses joy by sharing a nostalgic memory of his childhood with Joe, which he intends to use as a positive memory for Joe."
+  },
+  {
+    "id": "test_774_7",
+    "gpt_label": "Rachel's joy stems from the stranger's playful, slightly confused attempt to help her locate Phoebe, which she interprets as a friendly gesture despite the stranger's lack of knowledge."
+  },
+  {
+    "id": "test_320_10",
+    "gpt_label": "Chandler is expressing joy because he is being told he is not technically a doctor and Monica is jokingly correcting him about his condition, which is a social interaction that triggered his amusement."
+  },
+  {
+    "id": "test_234_5",
+    "gpt_label": "Tommy insulted Rachel by calling her a \"doofy idiot\" and asking her to describe her favorite summer activity, which caused her anger."
+  },
+  {
+    "id": "test_888_17",
+    "gpt_label": "Emily is angry because she feels rejected and threatened by Ross's refusal to help her, leading to a verbal outburst and physical threat."
+  },
+  {
+    "id": "test_389_0",
+    "gpt_label": "Rachel: All right!!"
+  },
+  {
+    "id": "test_821_14",
+    "gpt_label": "Ross saw Dr. Geller and was happy to see him."
+  },
+  {
+    "id": "test_844_14",
+    "gpt_label": "Joy expressed due to the humorous misunderstanding of the scientist's name and the absurdity of the family's financial situation."
+  },
+  {
+    "id": "test_611_13",
+    "gpt_label": "Chandler joked that Rachel had never used the card much, which caused her surprise and joy."
+  },
+  {
+    "id": "test_953_18",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_625_19",
+    "gpt_label": "Joey asked for money to pay for a date, which caused Ross to express disappointment and frustration."
+  },
+  {
+    "id": "test_973_13",
+    "gpt_label": "Monica is expressing sadness because she believes Richard is over her, which contradicts her earlier statement that she is still awake and needs to pee."
+  },
+  {
+    "id": "test_553_16",
+    "gpt_label": "Director: Okay, you're dancing with that girl over there."
+  },
+  {
+    "id": "test_733_4",
+    "gpt_label": "The target utterance is a direct response to the speaker's statement that they are still married, causing joy."
+  },
+  {
+    "id": "test_996_18",
+    "gpt_label": "Emily is angry because Ross misunderstood her statement about postponing the wedding as a choice between \"now\" and \"never,\" leading to a misunderstanding about the importance of the event."
+  },
+  {
+    "id": "test_199_4",
+    "gpt_label": "Rachel's sadness stems from the specific conversation where Monica's remark about Ross and her past relationship triggered Rachel's realization that she was struggling to handle the situation."
+  },
+  {
+    "id": "test_946_14",
+    "gpt_label": "Monica's repeated \"do it\" and \"woo-woo\" are a direct social interaction triggered by Phoebe's previous joke about blowing a kiss to get attention, leading to her emotional outburst."
+  },
+  {
+    "id": "test_203_10",
+    "gpt_label": "Rachel's comment about shaving her head and her subsequent compliment to Bonnie's coolness triggered Bonnie's joy."
+  },
+  {
+    "id": "test_667_3",
+    "gpt_label": "Chandler joked about having a condom in his wallet while Monica corrected him about stealing, causing him to laugh and express joy."
+  },
+  {
+    "id": "test_492_2",
+    "gpt_label": "Joey's response to a question about his hands being wet is a direct confirmation of a previously stated fact, causing him to express joy."
+  },
+  {
+    "id": "test_398_13",
+    "gpt_label": "She was sad because she realized the person she liked was a pig."
+  },
+  {
+    "id": "test_102_2",
+    "gpt_label": "Rachel is surprised because Phoebe contradicts her earlier statement that she had hair, implying she never said she was bald."
+  },
+  {
+    "id": "test_644_9",
+    "gpt_label": "Chandler is angry because Monica's accusation of kissing a man in the dark triggered his defense and subsequent laughter, leading to a conflict over his own behavior."
+  },
+  {
+    "id": "test_635_7",
+    "gpt_label": "Chandler's polite refusal to move his thumb was a social interaction that caused Monica's joy."
+  },
+  {
+    "id": "test_895_6",
+    "gpt_label": "Mr. Treeger is angry because he believes the gas leak could cause the entire building to explode, leading to a potential chain reaction of questions and a desire to rush the situation."
+  },
+  {
+    "id": "test_887_5",
+    "gpt_label": "Ross is angry because he is being told he attacked his ex-wife and is now married to one of them, which he claims is a lie."
+  },
+  {
+    "id": "test_590_8",
+    "gpt_label": "Phoebe is expressing sadness because she is disappointed that Kyle has lied about his ex-wife's whereabouts and is now facing a difficult situation involving her ex-wife."
+  },
+  {
+    "id": "test_956_13",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_940_8",
+    "gpt_label": "The target utterance expresses joy because Phoebe is surprised that Monica has already told her sister she doesn't live there anymore."
+  },
+  {
+    "id": "test_123_9",
+    "gpt_label": "Phoebe is expressing disgust at Monica's refusal to fire him because she is threatening to dump him the same day, which creates a direct conflict and social awkwardness."
+  },
+  {
+    "id": "test_777_12",
+    "gpt_label": "Joy is expressed due to the social interaction where Ross compliments Rachel's eye for the stuff and offers to help her redecorate, leading to a shared joy."
+  },
+  {
+    "id": "test_8_5",
+    "gpt_label": "Customer agreed to bury the ring and said goodbye."
+  },
+  {
+    "id": "test_379_5",
+    "gpt_label": "Rachel expresses sadness because she feels wronged by Mark's previous statement about getting back at Ross."
+  },
+  {
+    "id": "test_363_0",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_145_3",
+    "gpt_label": "Gary's surprise was triggered by Monica's comment about the telescope, which led to Joey's subsequent reaction of feeling out of place and unable to cook."
+  },
+  {
+    "id": "test_549_3",
+    "gpt_label": "Receptionist: Well, here's a schedule of what's coming up."
+  },
+  {
+    "id": "test_888_14",
+    "gpt_label": "Joy is caused by the specific conversational trigger of the speaker using the phrase \"yeah?\" in response to Emily's statement about Liam's knees, which elicits a playful correction and shared understanding of the situation."
+  },
+  {
+    "id": "test_771_2",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_572_18",
+    "gpt_label": "Evil Bitch is angry because Ross is accusing her of looking at Rachel while she is in labor, causing a conflict over privacy and trust."
+  },
+  {
+    "id": "test_95_10",
+    "gpt_label": "Rachel was upset that Joey was telling her to move on because Joey was jokingly suggesting she could do it with anything, causing her to feel rejected and angry."
+  },
+  {
+    "id": "test_236_2",
+    "gpt_label": "The vendor's playful teasing about the postcards and the humorous comparison to tourists and tourists' choices triggered Joey's laughter and joy."
+  },
+  {
+    "id": "test_99_4",
+    "gpt_label": "chandler is being friendly to cassie and accepting her critique."
+  },
+  {
+    "id": "test_594_9",
+    "gpt_label": "Drake's distress stems from the sudden revelation that his brother is a miracle worker, causing him to feel betrayed and overwhelmed by the unexpected news."
+  },
+  {
+    "id": "test_218_8",
+    "gpt_label": "Joey is expressing joy because he is being told he is not being treated like a waiter in the audience, which is a social interaction that triggered his positive reaction."
+  },
+  {
+    "id": "test_615_6",
+    "gpt_label": "Monica is surprised by Chandler's repeated insults about her flaws and the unfairness of the situation."
+  },
+  {
+    "id": "test_578_5",
+    "gpt_label": "Mr. Heckles was surprised by Eric's statement that he could be Chandler's new roommate after Eric mentioned he had told him in person."
+  },
+  {
+    "id": "test_614_18",
+    "gpt_label": "Rachel agreed to quit and asked for patches, which triggered her joy."
+  },
+  {
+    "id": "test_593_5",
+    "gpt_label": "Robert is expressing frustration and anger over a recurring family incident, likely due to a misunderstanding or conflict regarding the family place."
+  },
+  {
+    "id": "test_161_4",
+    "gpt_label": "The reason he's happy is that Chloe's remark about the girlfriend's back caused a surprise and shared joy."
+  },
+  {
+    "id": "test_326_7",
+    "gpt_label": "Rachel was happy because she was joking about her future baby."
+  },
+  {
+    "id": "test_615_15",
+    "gpt_label": "Rachel expresses anger because she feels unfairly treated by Chandler for her knuckle-cracking, which she perceives as annoying and unfair to Joey."
+  },
+  {
+    "id": "test_782_5",
+    "gpt_label": "Rachel was happy because Mark had told her she was not with Ross, which made her feel free to say \"Oh, okay."
+  },
+  {
+    "id": "test_499_9",
+    "gpt_label": "Phoebe's joy stems from the specific joke about Joey marrying her ex-girlfriend, which she had previously teased."
+  },
+  {
+    "id": "test_617_8",
+    "gpt_label": "Phoebe expresses sadness because Monica's statement that Rachel is likely to die of her own illness creates a direct threat to her relationship and hope."
+  },
+  {
+    "id": "test_74_3",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_962_3",
+    "gpt_label": "Monica expresses joy because she believes the family will start a new life."
+  },
+  {
+    "id": "test_772_11",
+    "gpt_label": "Rachel's joy was triggered by the doctor's playful, humorous correction of her name and the subsequent shared joke about her future, which she accepted as a relief."
+  },
+  {
+    "id": "test_922_4",
+    "gpt_label": "Phoebe's request for photos and chocolate was the concrete trigger that caused her joy, as she felt better about Ross after Rachel explained the lack of stores."
+  },
+  {
+    "id": "test_955_5",
+    "gpt_label": "anger"
+  },
+  {
+    "id": "test_553_20",
+    "gpt_label": "Director: Really, y'think so? I don't.."
+  },
+  {
+    "id": "test_332_3",
+    "gpt_label": "Joey is expressing joy because he is being told to soak his feet and is being mocked for his small feet, which is a social interaction causing his reaction."
+  },
+  {
+    "id": "test_638_6",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_902_1",
+    "gpt_label": "Ross's surprise was triggered by Monica's explicit statement that he was drunk, which he interpreted as a direct insult to his mother."
+  },
+  {
+    "id": "test_475_4",
+    "gpt_label": "Monica saw Phoebe punch her, causing her to feel shocked and surprised."
+  },
+  {
+    "id": "test_596_15",
+    "gpt_label": "anger"
+  },
+  {
+    "id": "test_421_4",
+    "gpt_label": "Joey asked Rachel to stand up straight and take deep breaths to calm down, which caused Rachel to express fear."
+  },
+  {
+    "id": "test_175_3",
+    "gpt_label": "Rachel was shocked by the sudden and explicit joke about her phone being put in her pants, which she had previously misunderstood as a serious contract dispute."
+  },
+  {
+    "id": "test_395_6",
+    "gpt_label": "Joey is angry because Ross interrupted him by saying it was over, causing Joey to feel rejected and frustrated."
+  },
+  {
+    "id": "test_692_1",
+    "gpt_label": "Rachel expresses joy by acknowledging Ross's apology and highlighting his kindness, which she finds deeply meaningful despite the previous work."
+  },
+  {
+    "id": "test_796_6",
+    "gpt_label": "Chandler asked for a minute and then asked if Ms. McKenna had fallen asleep, prompting her surprise."
+  },
+  {
+    "id": "test_86_3",
+    "gpt_label": "Rachel is expressing joy because she is jokingly acknowledging a misunderstanding about the type of cigarettes she actually smokes, which is a concrete conversational trigger for her reaction."
+  },
+  {
+    "id": "test_388_2",
+    "gpt_label": "Joey's request for a bathroom floor redo is triggered by Monica's complaint about his old, dingy floor, leading to a humorous exchange where Joey jokes about the tiles being glued down and Monica's frustration with his poor workmanship."
+  },
+  {
+    "id": "test_563_7",
+    "gpt_label": "Rachel asked Monica if she would be a surrogate, which triggered Monica's joy."
+  },
+  {
+    "id": "test_851_3",
+    "gpt_label": "Joey's joy stems from Kristen's playful and reassuring comment about his name, which he found amusing and confirmed his plan to visit."
+  },
+  {
+    "id": "test_241_12",
+    "gpt_label": "Rachel's direct refusal to comply with Joey's suggestion to try on lingerie together triggered Joey's disgust."
+  },
+  {
+    "id": "test_652_6",
+    "gpt_label": "Monica's joy is triggered by Ross's humorous remark about the women looking like bald men, which she finds amusing and relatable."
+  },
+  {
+    "id": "test_812_2",
+    "gpt_label": "Monica's surprise at the contrast between her previous statement and Chandler's enthusiastic response about the earrings caused her to express disappointment."
+  },
+  {
+    "id": "test_857_1",
+    "gpt_label": "Ross expresses sadness due to the conflict between his desire to stay in one place and Monica's urgent need to catch a plane for New York."
+  },
+  {
+    "id": "test_356_5",
+    "gpt_label": "Joy, as Joey expresses joy at Chandler's joke about the \"hot\" jam, which is a social interaction that triggered his reaction."
+  },
+  {
+    "id": "test_83_10",
+    "gpt_label": "Ross is angry because he is being mocked by Monica for claiming men are not nice, which he perceives as a cruel insult."
+  },
+  {
+    "id": "test_932_4",
+    "gpt_label": "Rachel is angry because she feels Monica's previous comments about \"friends hooking up\" and \"kissing one of them\" were inappropriate and made her feel rejected."
+  },
+  {
+    "id": "test_248_5",
+    "gpt_label": "Joy caused by the surprise at Monica's sudden admission of cheating and the subsequent apology."
+  },
+  {
+    "id": "test_49_1",
+    "gpt_label": "Joy is expressed due to the social interaction where Monica and Ross joke about Dana's name change, causing Chandler to laugh and react positively."
+  },
+  {
+    "id": "test_334_7",
+    "gpt_label": "Joy is expressed due to the social interaction where Kathy apologized and Chandler reassured her that the situation was fine."
+  },
+  {
+    "id": "test_455_17",
+    "gpt_label": "Rachel is disgusted by the comment that she is a manipulative bitch because she feels intimidated by Ross and wants to avoid the topic."
+  },
+  {
+    "id": "test_242_4",
+    "gpt_label": "Joy, as Chandler was relieved to have been able to contact Jill after being scared by her previous behavior."
+  },
+  {
+    "id": "test_481_11",
+    "gpt_label": "Rachel is surprised by Monica's confusion about the names, leading to a humorous exchange where Rachel jokes about the complexity of the situation."
+  },
+  {
+    "id": "test_289_4",
+    "gpt_label": "Surprise at the sudden interruption of a serious conversation by a stranger."
+  },
+  {
+    "id": "test_530_9",
+    "gpt_label": "Phoebe's anger stems from the sudden revelation that she is her own mother, which she felt was inappropriate and made her feel foolish."
+  },
+  {
+    "id": "test_104_1",
+    "gpt_label": "Cliff was surprised by Rachel's denial that they had actually gotten married."
+  },
+  {
+    "id": "test_358_1",
+    "gpt_label": "Joy because of the surprise revelation that the dentist's patients were actually dead."
+  },
+  {
+    "id": "test_328_8",
+    "gpt_label": "Chandler is expressing sadness over the loss of his friend Jill due to the conflict over her relationship with Rachel."
+  },
+  {
+    "id": "test_538_4",
+    "gpt_label": "Rachel's joy was triggered by the specific remark about Phoebe's presence and the subsequent discussion about the flea market."
+  },
+  {
+    "id": "test_544_8",
+    "gpt_label": "Rachel was happy because she enjoyed the conversation about coffee and shared a moment of humor with Joshua."
+  },
+  {
+    "id": "test_365_4",
+    "gpt_label": "Rachel was happy that her friend had a message from her, which was a social interaction that triggered her joy."
+  },
+  {
+    "id": "test_723_4",
+    "gpt_label": "Ross is expressing joy because he heard Chandler mention Monica asking him to marry him, which triggered his surprise and amusement."
+  },
+  {
+    "id": "test_552_1",
+    "gpt_label": "Julie is happy because she found a name that sounds more pleasant."
+  },
+  {
+    "id": "test_686_6",
+    "gpt_label": "Monica was upset that Rachel did not want to be responsible for her wedding dress."
+  },
+  {
+    "id": "test_83_2",
+    "gpt_label": "The target utterance is a direct, aggressive retort to a previous insult (\"kurt douglas\"), causing the speaker to become angry."
+  },
+  {
+    "id": "test_260_4",
+    "gpt_label": "Phoebe expresses sadness because Joey's question about her father's whereabouts triggers her to explain that she is avoiding him to avoid being told where he is."
+  },
+  {
+    "id": "test_676_13",
+    "gpt_label": "The speaker is expressing joy because she has been told to leave her apartment, which she finds absurd and upsetting."
+  },
+  {
+    "id": "test_287_8",
+    "gpt_label": "Joey's statement that she is vulnerable and needy, followed by Chandler's playful comment about her friend sounding like a \"pathetic mess,\" caused the target utterance."
+  },
+  {
+    "id": "test_469_0",
+    "gpt_label": "Rachel's repeated use of \"very\" and \"really\" to describe her own state of being, combined with the context of her husband's medical news, caused her delight."
+  },
+  {
+    "id": "test_481_3",
+    "gpt_label": "Rachel's statement about people doing it all the time triggered Monica's surprise."
+  },
+  {
+    "id": "test_429_6",
+    "gpt_label": "Lorraine's comment about checking coats and washing hands triggered a sudden realization that Joey had brought a white zinfandel and a glass of red wine, causing her to feel sad."
+  },
+  {
+    "id": "test_839_12",
+    "gpt_label": "Phoebe felt disgusted because Ursula used her name in the dialogue."
+  },
+  {
+    "id": "test_675_3",
+    "gpt_label": "Rachel is expressing joy because she is surprised to learn that the girl she is talking to is actually the same person as the girl she is talking to."
+  },
+  {
+    "id": "test_315_4",
+    "gpt_label": "Monica is angry because Phoebe asked her to say yes to a catering business offer, which she refused due to the one-night-only constraint."
+  },
+  {
+    "id": "test_161_3",
+    "gpt_label": "The cause is the surprise at Rachel's sudden and enthusiastic response to the previous message, which triggered Ross's laughter and joy."
+  },
+  {
+    "id": "test_388_1",
+    "gpt_label": "Joey is expressing joy at Monica's humorous and relatable comment about the old, dingy bathroom floor, which he finds amusing and endearing."
+  },
+  {
+    "id": "test_654_7",
+    "gpt_label": "Monica's repeated \"i am!!\" and \"i will cook anything you want in here\" triggered a sudden realization that Chandler was joking about Valentine's Day, leading to his emotional outburst."
+  },
+  {
+    "id": "test_892_0",
+    "gpt_label": "Joey is surprised by Chandler's revelation that he is the Vice President of a company doing data reconfiguration, which makes him question his own ability to do the job."
+  },
+  {
+    "id": "test_666_11",
+    "gpt_label": "Monica is angry because Joey lied about the chicken being closed and claimed to go to John's, which made Monica believe the event was a fake gala and she felt betrayed."
+  },
+  {
+    "id": "test_231_5",
+    "gpt_label": "Joey was surprised by Sophie's sudden claim that she had a deadline to go home, which caused him to yell at Rachel."
+  },
+  {
+    "id": "test_120_12",
+    "gpt_label": "Surprise because Chandler suggested a game room while Monica insisted the guest room be filled with antiques."
+  },
+  {
+    "id": "test_46_3",
+    "gpt_label": "Surprise triggered by Monica's statement that they won the apartment back, which contradicted the previous context of Ace being low."
+  },
+  {
+    "id": "test_938_7",
+    "gpt_label": "Joey's surprise was triggered by Jennifer's unavailability, prompting him to ask if she was home."
+  },
+  {
+    "id": "test_969_0",
+    "gpt_label": "Ross is angry because he feels rejected and threatened by Joey's refusal to invite Gunther to the game."
+  },
+  {
+    "id": "test_61_0",
+    "gpt_label": "chandler: no. no, not at all, that's-that's ridiculous."
+  },
+  {
+    "id": "test_979_3",
+    "gpt_label": "Surprise"
+  },
+  {
+    "id": "test_766_6",
+    "gpt_label": "Phoebe expresses joy by clarifying her own flakiness and offering to say anything, which directly addresses Monica's previous statement about being a pushover."
+  },
+  {
+    "id": "test_995_1",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_996_7",
+    "gpt_label": "Ross misunderstood Emily's statement about postponing the wedding as a request to ask people to do it, leading to anger."
+  },
+  {
+    "id": "test_456_3",
+    "gpt_label": "The speaker's surprise is caused by the sudden revelation that the ring Chandler had previously picked was actually stolen by a stranger, leading to a confrontation over the ring's ownership and Chandler's subsequent apology."
+  },
+  {
+    "id": "test_223_1",
+    "gpt_label": "The speaker is expressing fear because of a potential misunderstanding about the speaker's gender."
+  },
+  {
+    "id": "test_255_9",
+    "gpt_label": "Monica's statement about being a felon in 48 states and her reference to \"shiny guys named chad\" triggered a sudden realization that Ethan was in love with her, causing him to apologize for not telling her."
+  },
+  {
+    "id": "test_610_7",
+    "gpt_label": "Joy caused by the social interaction of the joke"
+  },
+  {
+    "id": "test_996_19",
+    "gpt_label": "Emily is angry because Ross misinterpreted her statement about postponing the wedding as a joke, leading to a misunderstanding about the importance of the event."
+  },
+  {
+    "id": "test_2_3",
+    "gpt_label": "Ross misunderstood the instruction to lift the elevator straight up over the head, leading to a sudden and exaggerated reaction."
+  },
+  {
+    "id": "test_372_12",
+    "gpt_label": "Joy because Roger made a joke about the friends' liking problem and phoebe's reaction was to describe the friends as intense and creepy."
+  },
+  {
+    "id": "test_699_0",
+    "gpt_label": "Surprise that the lurker is claiming to be the victim of a drug ring while Phoebe denies it."
+  },
+  {
+    "id": "test_273_6",
+    "gpt_label": "Chandler's refusal to disclose Monica's past actions to Phoebe, combined with Phoebe's subsequent invitation to a coffee shop, likely triggered Phoebe's joy by resolving the underlying conflict and providing a positive social interaction."
+  },
+  {
+    "id": "test_541_0",
+    "gpt_label": "Ross expresses joy at Carol's suggestion to spice things up and try new things for fun, which directly triggered his reaction."
+  },
+  {
+    "id": "test_244_15",
+    "gpt_label": "Ross is angry because he feels his friend Monica is being rude and dismissive of his furniture issue."
+  },
+  {
+    "id": "test_826_2",
+    "gpt_label": "Joy is expressed due to the surprise and playful teasing about the play's quality."
+  },
+  {
+    "id": "test_676_1",
+    "gpt_label": "Rachel's surprise is triggered by the sudden shift from a casual conversation to a direct, confrontational statement about her apartment, which she interprets as a personal attack."
+  },
+  {
+    "id": "test_962_0",
+    "gpt_label": "Chandler's remark that they \"just started a family\" triggered Monica's joy by confirming the belief that they would have a child of their own."
+  },
+  {
+    "id": "test_523_20",
+    "gpt_label": "Ross is happy because he learned that his colleague made a move on him."
+  },
+  {
+    "id": "test_936_1",
+    "gpt_label": "Surprise because Phoebe misinterpreted Rachel's question about the duck food location as a question about whether Rachel would say she loves him."
+  },
+  {
+    "id": "test_649_2",
+    "gpt_label": "Rachel was surprised by Joey's playful teasing about his roommate's sexuality, which triggered her laughter and joy."
+  },
+  {
+    "id": "test_236_6",
+    "gpt_label": "The vendor's comment about tourists and the vendor's statement that he is not going to be embarrassed anymore caused Joey's surprise."
+  },
+  {
+    "id": "test_812_5",
+    "gpt_label": "Monica is angry because she feels cheated and rejected by her boyfriend, leading to a conflict over the earrings."
+  },
+  {
+    "id": "test_259_1",
+    "gpt_label": "Ross was shocked by the sudden revelation that Dr. Leedbetter had thrown his sandwich away, causing him to panic and repeat the action multiple times."
+  },
+  {
+    "id": "test_883_3",
+    "gpt_label": "Rachel is expressing sadness because she feels rejected by her friend, Phoebe, who has stated she is gay."
+  },
+  {
+    "id": "test_936_4",
+    "gpt_label": "Rachel is expressing joy because she is being told she is going to London to tell Ross about her feelings, which is a concrete conversational trigger."
+  },
+  {
+    "id": "test_658_3",
+    "gpt_label": "Monica's question about calling Rachel was triggered by Chandler's playful teasing and the previous joke about the \"testosterone\" machine, leading to a shared amusement and a positive reaction."
+  },
+  {
+    "id": "test_920_4",
+    "gpt_label": "The student's surprise at seeing his best friends smeared across the canvas caused him to laugh and express joy."
+  },
+  {
+    "id": "test_678_6",
+    "gpt_label": "Phoebe is expressing joy because she is surprised to learn that her friend Monica is her own friend."
+  },
+  {
+    "id": "test_220_0",
+    "gpt_label": "The target utterance expresses joy because Phoebe apologized for her perceived \"edgy\" behavior at the shower, which was a specific social interaction that resolved a previous misunderstanding."
+  },
+  {
+    "id": "test_47_4",
+    "gpt_label": "Joey is validating his perspective by confirming the baby's scent, which triggers his joy."
+  },
+  {
+    "id": "test_802_4",
+    "gpt_label": "Ross's comment about the middle balcony triggered Phoebe's surprise and joy, as she expected a specific location for the sting tickets."
+  },
+  {
+    "id": "test_976_1",
+    "gpt_label": "Rachel is expressing joy because she was told to play a song for Phoebe, which she finds amusing and unexpected."
+  },
+  {
+    "id": "test_156_12",
+    "gpt_label": "Chandler lied to Doug about Monica's work status and then claimed to be choking someone to make Doug feel guilty, causing Doug to express anger."
+  },
+  {
+    "id": "test_241_9",
+    "gpt_label": "Joey was happy because he was told he was an actor on television, which was a surprising and positive revelation."
+  },
+  {
+    "id": "test_518_6",
+    "gpt_label": "Joey's frustration and confusion about being told to \"fly\" and \"pick it up\" caused the emotion."
+  },
+  {
+    "id": "test_329_7",
+    "gpt_label": "Monica expresses anger because she feels rejected and misunderstood by Rachel, who dismisses her statement with a sarcastic comment about her moving."
+  },
+  {
+    "id": "test_455_10",
+    "gpt_label": "Julie's reaction to Monica's comment about being \"so incredibly beautiful\" was a surprise that triggered her joy, as she felt she had been unfairly humiliated by Monica's previous remarks."
+  },
+  {
+    "id": "test_258_12",
+    "gpt_label": "Joy"
+  },
+  {
+    "id": "test_858_4",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_563_1",
+    "gpt_label": "Rachel asked if Kathy would be a surrogate, which triggered her joy."
+  },
+  {
+    "id": "test_817_0",
+    "gpt_label": "Joy was caused by Joey's revelation that Phoebe loved him, which triggered Phoebe's emotional reaction of disbelief and desire to make up."
+  },
+  {
+    "id": "test_596_2",
+    "gpt_label": "Joy is expressed because Joey agrees with Phoebe's statement that only a genius would swallow a sonic blaster gun."
+  },
+  {
+    "id": "test_554_6",
+    "gpt_label": "Rachel expresses joy at discovering that Chandler is taking off her coat, which she finds terrible, likely triggered by the sudden visual shock of the action."
+  },
+  {
+    "id": "test_40_2",
+    "gpt_label": "Chandler's joke about the great video camera and the irony of asking for souvenirs caused his joy."
+  },
+  {
+    "id": "test_720_3",
+    "gpt_label": "Joyful reaction to a joke about Ross surviving college and being a \"quiet down thing"
+  },
+  {
+    "id": "test_918_11",
+    "gpt_label": "She is upset that her name is being changed to a generic name, which she felt was a mistake despite her desire to name the baby."
+  },
+  {
+    "id": "test_214_1",
+    "gpt_label": "Joey's repeated use of \"it was\" and \"probably mostly my fault\" to deflect from a clear statement of his own fault caused him to express sadness."
+  },
+  {
+    "id": "test_777_4",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_638_11",
+    "gpt_label": "Joy expressed due to the surprise at Ross's admission that his childhood memories were not as cherished as he used to."
+  },
+  {
+    "id": "test_665_0",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_507_11",
+    "gpt_label": "The target utterance expresses joy because Monica's previous statement about things happening and not planning them was interpreted as a joke or a playful comment, which elicited a positive response."
+  },
+  {
+    "id": "test_88_11",
+    "gpt_label": "The host's repeated use of the phrase \"flingin'-flangin'\" to describe the cartons' hard-to-open nature triggered Ross's surprise."
+  },
+  {
+    "id": "test_650_2",
+    "gpt_label": "The reason she was happy was that she had an interview."
+  },
+  {
+    "id": "test_279_1",
+    "gpt_label": "Rachel was upset because Joey made her cry and told her to forget about it, causing her to feel sad."
+  },
+  {
+    "id": "test_222_9",
+    "gpt_label": "Monica's polite refusal to attend the wedding was partly due to her misunderstanding that Doug was not invited, which triggered her joy."
+  },
+  {
+    "id": "test_810_8",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_88_12",
+    "gpt_label": "Joy was caused by the host's joke about the milk cartons being \"flingin'-flangin' hard to open\" and the subsequent realization that the product guarantees easy opening."
+  },
+  {
+    "id": "test_885_2",
+    "gpt_label": "Joey expresses joy by clarifying his inability to take Rachel's offer of ten free tickets back, revealing a misunderstanding about the price."
+  },
+  {
+    "id": "test_877_4",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_12_4",
+    "gpt_label": "Chandler is angry because Ross is insulting Monica's feelings about living with him, which Chandler interprets as a threat to his own happiness."
+  },
+  {
+    "id": "test_336_10",
+    "gpt_label": "Monica was shocked by Ross's claim of selling 500 boxes, leading to her exclamation \"Oh God!"
+  },
+  {
+    "id": "test_922_5",
+    "gpt_label": "Rachel is surprised because phoebe asked her to bring photos and chocolate for Ross, which she refused, causing her to question her own ability to fulfill the request."
+  },
+  {
+    "id": "test_858_0",
+    "gpt_label": "The reason for her surprise was that she didn't know why it was the most spectacular part."
+  },
+  {
+    "id": "test_820_8",
+    "gpt_label": "Joey's delight stems from the positive feedback and praise he received from Monica regarding the movie's quality and the director's role."
+  },
+  {
+    "id": "test_996_17",
+    "gpt_label": "Emily is angry because she misunderstood Ross's statement about postponing the wedding, leading to a conflict over the meaning of \"now or never\" and a misunderstanding of the wedding's importance."
+  },
+  {
+    "id": "test_229_2",
+    "gpt_label": "Rachel is expressing joy because Joey is jokingly correcting her about a specific detail about a pet's name, which is a social interaction triggering her amusement."
+  },
+  {
+    "id": "test_450_23",
+    "gpt_label": "The emotion is expressed due to the situation described in the dialogue."
+  },
+  {
+    "id": "test_933_18",
+    "gpt_label": "Customer: Hey, waiter."
+  },
+  {
+    "id": "test_252_1",
+    "gpt_label": "Ross is angry because he feels betrayed by Chandler's refusal to accept full responsibility for the breakup."
+  },
+  {
+    "id": "test_351_8",
+    "gpt_label": "Ross explained he was not in love with Rachel but treated her like a friend, causing Mona's surprise and joy."
+  },
+  {
+    "id": "test_966_7",
+    "gpt_label": "Phoebe expresses joy by agreeing with Rachel's statement that Rachel is scared of Joey's behavior, which she interprets as a trick."
+  },
+  {
+    "id": "test_825_0",
+    "gpt_label": "Joey is surprised Monica is not crazy because Monica is not a crazy lady."
+  },
+  {
+    "id": "test_374_14",
+    "gpt_label": "The woman's statement that they are celebrating their love together and don't have to get free stuff directly triggered the woman's joy."
+  },
+  {
+    "id": "test_659_17",
+    "gpt_label": "The reason for his delight is that Carol teaches sixth grade."
+  },
+  {
+    "id": "test_435_7",
+    "gpt_label": "Rachel's joy was her surprise at her husband's question about serving food on a sharp stick."
+  },
+  {
+    "id": "test_503_7",
+    "gpt_label": "Monica's direct question about the number of hearts and Chandler's immediate response to the specific number \"four\" triggered her joy."
+  },
+  {
+    "id": "test_953_1",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_689_9",
+    "gpt_label": "Monica was surprised to learn Chip was Matthew and that Rachel had a product report, which caused her to laugh and say \"oh my god"
+  },
+  {
+    "id": "test_96_9",
+    "gpt_label": "Rachel is angry because she feels insulted and threatened by Chandler's repeated comments about her relationship with Aurora and his own past relationship with Monica."
+  },
+  {
+    "id": "test_155_5",
+    "gpt_label": "Rachel expresses extreme sadness by describing a violent, ongoing fight with Ross and suggesting a break to cool off, indicating the emotion stems from the conflict and the threat of further violence."
+  },
+  {
+    "id": "test_657_10",
+    "gpt_label": "Megan asked about the photographer and best man, which triggered a surprise and disappointment that she almost called off her wedding."
+  },
+  {
+    "id": "test_227_0",
+    "gpt_label": "The reason she was scared was that Rachel would tell Joey about the bribery."
+  },
+  {
+    "id": "test_517_5",
+    "gpt_label": "Monica is upset because she feels rejected and threatened by Phoebe's aggressive and demanding behavior."
+  },
+  {
+    "id": "test_832_10",
+    "gpt_label": "Ross was surprised by Joey's success and the joke about the woman's location, causing him to laugh."
+  },
+  {
+    "id": "test_202_3",
+    "gpt_label": "Joy because Erin was happy to hear Joey was still here after spending the day with her friends."
+  },
+  {
+    "id": "test_410_6",
+    "gpt_label": "Ross misunderstood the context of the previous line as a joke about his own feelings, leading to a sudden realization that the situation was not about him but about the relationship."
+  },
+  {
+    "id": "test_939_19",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_817_8",
+    "gpt_label": "Joy is expressed due to the surprise and disappointment that Phoebe feels after Chandler reveals she loves Richard, which she now feels terrible about."
+  },
+  {
+    "id": "test_32_16",
+    "gpt_label": "Joey's repeated insistence that the feminist issue is a moral obligation and a woman's responsibility indicates his excitement or positive anticipation about the potential consequences of revealing this information."
+  },
+  {
+    "id": "test_886_12",
+    "gpt_label": "Disgust due to the absurdity of the joke about a pregnant woman cutting a tin can with an ordinary knife."
+  },
+  {
+    "id": "test_392_8",
+    "gpt_label": "Phoebe was happy because Joey mentioned seeing someone on the subway who looked like Joey and asked her to say hi, which triggered her joy."
+  },
+  {
+    "id": "test_541_13",
+    "gpt_label": "Carol asked about the idea of tying her partner up, which caused Ross to express surprise."
+  },
+  {
+    "id": "test_908_2",
+    "gpt_label": "Joey was surprised by Ross's sudden and aggressive demand to check the bug, which triggered his surprise reaction."
+  },
+  {
+    "id": "test_968_4",
+    "gpt_label": "Ross: Dude! How-how did you write this?"
+  },
+  {
+    "id": "test_895_10",
+    "gpt_label": "Mr. Treeger's repeated exclamation of \"whoa!\" and \"come on!\" triggered a sudden realization that the previous statement about a gas leak was factually incorrect, leading to his anger."
+  },
+  {
+    "id": "test_489_2",
+    "gpt_label": "Monica: Hi."
+  },
+  {
+    "id": "test_928_4",
+    "gpt_label": "Monica is angry because Richard lied about his intention to go to the counter and told her he missed the opportunity, which she feels betrayed."
+  },
+  {
+    "id": "test_319_11",
+    "gpt_label": "Monica was happy she could win the fight and be close enough to smell the blood."
+  },
+  {
+    "id": "test_945_12",
+    "gpt_label": "Rachel asks Guy to share another item, prompting a laugh and joy."
+  },
+  {
+    "id": "test_846_2",
+    "gpt_label": "Joy, as Phoebe is pleased to hear Chandler turn out to be a girl and is being named by her."
+  },
+  {
+    "id": "test_448_0",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_940_0",
+    "gpt_label": "She left lipstick marks on the phone, causing Ross to feel upset and sad."
+  },
+  {
+    "id": "test_811_0",
+    "gpt_label": "Joey was happy because Richard asked him to let him go, which triggered his emotional outburst."
+  },
+  {
+    "id": "test_868_0",
+    "gpt_label": "Cecilia's statement is a direct contradiction to Joey's previous admission that the matter is true, causing him to express anger."
+  },
+  {
+    "id": "test_251_0",
+    "gpt_label": "Rachel is angry because she cannot perform the task with her left hand and is frustrated by Ross's refusal to help."
+  },
+  {
+    "id": "test_831_3",
+    "gpt_label": "Rachel is expressing frustration and anger because Ross misunderstands her request for clarification and continues to repeat the same phrase, leading to her feeling unheard and annoyed."
+  },
+  {
+    "id": "test_393_3",
+    "gpt_label": "Liam's surprise is triggered by the sudden, aggressive shouting and physical altercation between Ross and Liam, which caused him to react with shock."
+  },
+  {
+    "id": "test_499_6",
+    "gpt_label": "Rachel's statement was a direct reference to Phoebe's previous joke about locking Joey up, which triggered her amusement and joy."
+  },
+  {
+    "id": "test_226_10",
+    "gpt_label": "Tom is upset because Rachel is publicly humiliating him by mocking his job and his friend, which causes him to feel sad."
+  },
+  {
+    "id": "test_241_4",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_207_17",
+    "gpt_label": "Mischa is expressing anger because Monica is asking him to sit silently while he and Phoebe have a conversation, which he perceives as an insult to his dignity."
+  },
+  {
+    "id": "test_844_2",
+    "gpt_label": "Ross is expressing joy because he is sharing a meal with his friend Joey, which is a concrete conversational trigger for the emotion."
+  },
+  {
+    "id": "test_790_0",
+    "gpt_label": "Rachel's surprise is triggered by Joey's apology for forgetting Ross's Rachel thing, which she interprets as a misunderstanding of his intent."
+  },
+  {
+    "id": "test_552_0",
+    "gpt_label": "Disgust caused by the explicit mention of a monkey in the context of a conversation."
+  },
+  {
+    "id": "test_38_0",
+    "gpt_label": "The student's surprise at the role on the show triggered joy."
+  },
+  {
+    "id": "test_196_1",
+    "gpt_label": "disgust"
+  },
+  {
+    "id": "test_736_13",
+    "gpt_label": "Ross is expressing joy because he is being told to stop holding a candy bar and is being told to stop talking about it."
+  },
+  {
+    "id": "test_264_0",
+    "gpt_label": "anger"
+  },
+  {
+    "id": "test_982_2",
+    "gpt_label": "Joey is expressing joy because he is jokingly claiming to be an expert at cups, which is a specific conversational trigger and remark in the dialogue."
+  },
+  {
+    "id": "test_264_13",
+    "gpt_label": "Chandler offered Ross a chance to express himself by writing a poem about his love for Monica, which Ross found amusing and appreciated."
+  },
+  {
+    "id": "test_210_6",
+    "gpt_label": "Chandler's reaction to the time discrepancy between his own statement and the others' is that he feels violated and not in a good way."
+  },
+  {
+    "id": "test_418_5",
+    "gpt_label": "Joey expresses joy by acknowledging the medical test and receiving a clear, direct answer to his questions, which he finds reassuring and positive."
+  },
+  {
+    "id": "test_418_9",
+    "gpt_label": "Joy is expressed because Joey asks a question about his age that Cliff answers confidently, revealing a positive interaction and shared understanding despite the previous conflict about commitment."
+  },
+  {
+    "id": "test_918_2",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_892_15",
+    "gpt_label": "Monica is expressing joy because she expects her cooking to make the front page of the newspaper tomorrow."
+  },
+  {
+    "id": "test_791_7",
+    "gpt_label": "Rachel is expressing joy because she is being told to take her pregnant lady to a fancy restaurant and postpone childbirth."
+  },
+  {
+    "id": "test_913_1",
+    "gpt_label": "Joey is angry because he feels Chandler is refusing to play the game and is threatening to write five pages if he stops, which is a direct conflict over the game schedule."
+  },
+  {
+    "id": "test_942_2",
+    "gpt_label": "The woman on train made a bet with herself that the conductor was in Montreal, causing the conductor to express surprise at the specific detail."
+  },
+  {
+    "id": "test_602_5",
+    "gpt_label": "Angela expresses sadness because Monica's statement about Bob being \"unbelievable in bed\" and her brother's lack of knowledge about his virginity creates a conflict and disappointment."
+  },
+  {
+    "id": "test_758_5",
+    "gpt_label": "The girl's explicit comment about touching her own body triggered Frank's anger."
+  },
+  {
+    "id": "test_462_6",
+    "gpt_label": "Joey was surprised by Chandler's sudden and exaggerated praise of his old work pants, which implied a deep misunderstanding about his job's purpose."
+  },
+  {
+    "id": "test_747_5",
+    "gpt_label": "Joey is happy because he has a boyfriend."
+  },
+  {
+    "id": "test_614_12",
+    "gpt_label": "Rachel agreed to quit and suggested patch sisters, which triggered her joy."
+  },
+  {
+    "id": "test_508_15",
+    "gpt_label": "Joy is expressed due to the casting director's playful correction and Joey's enthusiastic response to the absurdity of the situation."
+  },
+  {
+    "id": "test_664_8",
+    "gpt_label": "Joy is expressed because Joey thinks Chandler is joking about a myth and the situation is a joke."
+  },
+  {
+    "id": "test_113_10",
+    "gpt_label": "Chandler's direct accusation of Monica throwing the ball hard and being a dropper triggered anger in Rachel."
+  },
+  {
+    "id": "test_504_8",
+    "gpt_label": "Joy is expressed due to Joey's playful teasing and the social interaction of Joey cutting Monica a piece of pie."
+  },
+  {
+    "id": "test_407_5",
+    "gpt_label": "Joey's request for a switch is triggered by his previous statement that the bee died after being stung, which he interprets as a joke or misunderstanding, leading to his joy."
+  },
+  {
+    "id": "test_874_6",
+    "gpt_label": "Joey is angry because he feels rejected by Rachel for giving up the bag, despite Rachel's attempt to clarify that the bag is just a controversial item."
+  },
+  {
+    "id": "test_896_3",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "test_847_3",
+    "gpt_label": "Ross is expressing joy because he is being told he didn't hang up by Rachel."
+  },
+  {
+    "id": "test_271_10",
+    "gpt_label": "Sadness due to Joey's refusal to do something after Katie's threat to walk out the door."
+  },
+  {
+    "id": "test_300_1",
+    "gpt_label": "Lydia's surprise stems from Joey's sudden realization that the Celtics cannot hit a boat, which she interprets as a sign of their inability to survive a rebuilding year."
+  },
+  {
+    "id": "test_860_5",
+    "gpt_label": "Jim's comment about writing erotic novels for children being wildly unpopular and his subsequent mention of his Ph.D. caused Phoebe to react with disgust."
+  },
+  {
+    "id": "test_393_5",
+    "gpt_label": "Joy is expressed due to the social interaction where Liam and Emily encourage Ross to get in the bloody scrum, causing Ross to feel excited."
+  },
+  {
+    "id": "test_557_6",
+    "gpt_label": "katie's direct remark about being a \"horny bitch\" triggered a loud, aggressive reaction from Ross, causing him to express joy."
+  },
+  {
+    "id": "test_635_0",
+    "gpt_label": "Surprise because Monica is shocked to learn that the airline employee cannot see her seat number."
+  },
+  {
+    "id": "357_1",
+    "gpt_label": "Chandler is angry because Monica asked him to borrow his goggles, which he perceives as a personal insult and a way to provoke his anger."
+  },
+  {
+    "id": "404_3",
+    "gpt_label": "Joey's sudden realization that his phone bill is not paid causes him to express sadness."
+  },
+  {
+    "id": "782_2",
+    "gpt_label": "Mark: Hi!"
+  },
+  {
+    "id": "909_7",
+    "gpt_label": "The reason she's happy is that she can mail the contract off."
+  },
+  {
+    "id": "745_11",
+    "gpt_label": "Phoebe's angry reaction stems from Chandler's explicit denial of guilt, which she interprets as a direct insult to her feelings."
+  },
+  {
+    "id": "457_0",
+    "gpt_label": "Rachel's surprise was triggered by Barry's sudden and dismissive comment about breaking up with her, which she interpreted as a personal rejection."
+  },
+  {
+    "id": "t_187_3",
+    "gpt_label": "nancy is joking about her job to deflect from a previous joke about smoking"
+  },
+  {
+    "id": "569_1",
+    "gpt_label": "Fear triggered by Elizabeth's sudden realization that Ross is still inside the room after he has just turned the lights off."
+  },
+  {
+    "id": "822_0",
+    "gpt_label": "The target utterance is a direct response to the speaker's admission that the zoo commercial was deemed \"pretty dumb,\" causing the speaker to express sadness."
+  },
+  {
+    "id": "752_4",
+    "gpt_label": "Carol was surprised by Ross's comment about the space and then felt grateful to Susan for the space she had done."
+  },
+  {
+    "id": "924_4",
+    "gpt_label": "The reason she was happy was that she was told she could ask the doctor questions and see what he like."
+  },
+  {
+    "id": "444_2",
+    "gpt_label": "Lydia is expressing sadness because she is being told she is not alone and has to rely on others, which contradicts her previous statement that she was by herself."
+  },
+  {
+    "id": "292_5",
+    "gpt_label": "The speaker's sudden realization that they have no one to talk to to the end of the conversation caused the sadness."
+  },
+  {
+    "id": "608_6",
+    "gpt_label": "Joey's laughter was triggered by a sudden realization that the previous candle's decline was a negative event, prompting a humorous response to the spooky situation."
+  },
+  {
+    "id": "796_8",
+    "gpt_label": "chandler is afraid of being called carol because he misheard her name as \"elaine\" and is upset about her son's appearance."
+  },
+  {
+    "id": "886_8",
+    "gpt_label": "Monica is happy that Rachel asked her about the knives because Rachel was surprised by Rachel's explanation that she didn't pay for them."
+  },
+  {
+    "id": "246_1",
+    "gpt_label": "Monica expressed sadness over Ross's previous behavior, which she felt uncomfortable with."
+  },
+  {
+    "id": "464_12",
+    "gpt_label": "Rachel is expressing joy because she is amused by a joke made by Chandler about being a grandmother."
+  },
+  {
+    "id": "913_13",
+    "gpt_label": "Joey agreed with Chandler to play hammer darts, which triggered his joy."
+  },
+  {
+    "id": "615_3",
+    "gpt_label": "anger"
+  },
+  {
+    "id": "29_2",
+    "gpt_label": "Monica is expressing joy at Chandler's playful, inappropriate joke about phoebe's relationship with Mike, which she perceives as a clever wordplay."
+  },
+  {
+    "id": "111_17",
+    "gpt_label": "Disgust caused by the explicit sexual act and the demand for underwear."
+  },
+  {
+    "id": "122_1",
+    "gpt_label": "Monica is expressing fear because she feels rejected by Rachel for her appearance and lifestyle, leading to a request for help."
+  },
+  {
+    "id": "252_3",
+    "gpt_label": "Ross is happy because Joey got accepted into San Diego."
+  },
+  {
+    "id": "236_9",
+    "gpt_label": "The vendor's anger stems from Joey's repeated insults about the vendor's own embarrassment and the vendor's own embarrassment at Joey's refusal to let him off the hook."
+  },
+  {
+    "id": "332_13",
+    "gpt_label": "Surprise triggered by Ross's realization that Joey is the \"nice one\" and the specific detail about dancing with kids all night."
+  },
+  {
+    "id": "482_2",
+    "gpt_label": "The Fireman is angry because he is told to disconnect the fire alarm, which is illegal, and Phoebe is upset that he is being told to do something she cannot do."
+  },
+  {
+    "id": "677_1",
+    "gpt_label": "Chandler's direct comment about Amy burning Joey's manuscript triggered Ross's surprise that he did not know who Joey was."
+  },
+  {
+    "id": "123_10",
+    "gpt_label": "Ross is angry because he believes Chandler's statement is physically impossible and he feels his page was put on his alumni page."
+  },
+  {
+    "id": "980_10",
+    "gpt_label": "chandler is expressing fear because he is being asked to perform a dangerous and potentially embarrassing task involving a letter to a sister, which triggers his anxiety about the situation."
+  },
+  {
+    "id": "t_68_0",
+    "gpt_label": "Rachel is angry because Joey lied about Monica and Chandler being in love and made a false claim about them being in love."
+  },
+  {
+    "id": "183_3",
+    "gpt_label": "neutral"
+  },
+  {
+    "id": "673_18",
+    "gpt_label": "Ross is surprised because he and Rachel must testify in court, a situation he previously avoided."
+  },
+  {
+    "id": "861_6",
+    "gpt_label": "Monica expresses sadness because she is shocked to learn that her mother stole the mints from restaurants, which contradicts her earlier statement that she loved them."
+  },
+  {
+    "id": "671_12",
+    "gpt_label": "Disgust"
+  },
+  {
+    "id": "84_4",
+    "gpt_label": "Rachel's surprise is triggered by the sudden revelation that her fiancé cannot see her, causing her to feel shocked and distressed."
+  },
+  {
+    "id": "306_1",
+    "gpt_label": "Ross was happy because Carol had asked him to see her the next night."
+  },
+  {
+    "id": "315_1",
+    "gpt_label": "Joy"
+  },
+  {
+    "id": "366_15",
+    "gpt_label": "Surprise at Chandler's repeated, nonsensical \"bing, bing, bing\" and \"boom, boom, ...\" comments, which he made in response to Janice's \"ow!"
+  },
+  {
+    "id": "522_3",
+    "gpt_label": "Rachel is surprised by the sudden announcement of her reservation time, which directly contradicts her previous statement that she would finish the task later."
+  },
+  {
+    "id": "354_6",
+    "gpt_label": "The speaker expresses sadness over a misunderstanding where the speaker's own presence was misidentified as the cause of the event."
+  },
+  {
+    "id": "93_1",
+    "gpt_label": "monica: Enhh"
+  },
+  {
+    "id": "535_0",
+    "gpt_label": "Hoshi teases Pete about his computer support line delay by calling it \"iron\" and \"steel,\" causing him to express joy."
+  },
+  {
+    "id": "716_4",
+    "gpt_label": "The head librarian's statement about understaffing and the librarian's refusal to help him caused Ross to feel threatened and angry."
+  },
+  {
+    "id": "54_1",
+    "gpt_label": "Rachel's question about forcing her to marry Bobby triggers her sadness as she realizes the situation is unjust and she cannot accept the marriage."
+  },
+  {
+    "id": "768_5",
+    "gpt_label": "Monica is expressing joy because she heard Chandler mention she had an invasive vaginal exam to get to, which she interprets as a fun situation."
+  },
+  {
+    "id": "442_3",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "271_0",
+    "gpt_label": "Rachel's surprise was triggered by Katie's repeated use of the phrase \"too much\" in a sarcastic, mocking tone, which she had previously used to mock Joey's friends."
+  },
+  {
+    "id": "514_2",
+    "gpt_label": "Joey is expressing joy because he is surprised that the stage director is not expecting him to answer the phone."
+  },
+  {
+    "id": "476_0",
+    "gpt_label": "The target utterance expresses sadness because Ross's previous statement about being scared of her in the room triggered a sudden realization that the fire originated in the aroma room, leading to a confrontation over the location."
+  },
+  {
+    "id": "640_0",
+    "gpt_label": "Mr. Posner complimented Ms. Green's impressive resume and filing system, which triggered Rachel's joy by confirming she had been trusted with important responsibilities and mentoring her."
+  },
+  {
+    "id": "336_3",
+    "gpt_label": "Ross is expressing joy because he sold all the mint treasures and received a sarcastic, humorous remark from Monica about needing stamp lickers."
+  },
+  {
+    "id": "840_9",
+    "gpt_label": "Phoebe is expressing joy because she is sharing a list of three positive traits about herself, which she feels is fair to others."
+  },
+  {
+    "id": "516_1",
+    "gpt_label": "Monica's repeated \"stop!\" and \"stop!\" signals frustration over Chandler's inability to see the price, causing her to express joy."
+  },
+  {
+    "id": "966_3",
+    "gpt_label": "Surprise because of the misunderstanding that he was talking to the baby."
+  },
+  {
+    "id": "t_22_4",
+    "gpt_label": "Monica's repeated use of the phrase \"we deal with it and move on!\" and her dismissive tone toward Chandler's admission that the relationship was over caused the target utterance to express sadness."
+  },
+  {
+    "id": "t_167_7",
+    "gpt_label": "The teacher's anger was because Phoebe completely stole her answer and gave it back to her."
+  },
+  {
+    "id": "828_5",
+    "gpt_label": "Rachel was surprised by the sudden revelation that her friend's machine was hers, leading to a moment of shock and confusion."
+  },
+  {
+    "id": "273_3",
+    "gpt_label": "Chandler's repeated refusal to discuss the ring choice due to his friend's comment about the toilet, combined with his subsequent apology, caused him to express sadness."
+  },
+  {
+    "id": "165_15",
+    "gpt_label": "chandler is surprised to find a crush on a woman he has been dating, causing him to reconsider his previous decision."
+  },
+  {
+    "id": "963_3",
+    "gpt_label": "Ross is angry because he was told he had to stop staring through the peep hole for three hours after Chandler claimed he slept with someone three hours after breaking up."
+  },
+  {
+    "id": "977_14",
+    "gpt_label": "anger"
+  },
+  {
+    "id": "t_51_1",
+    "gpt_label": "Rachel: Hi!"
+  },
+  {
+    "id": "666_12",
+    "gpt_label": "Danny asked for a ladle, and Monica responded with joy because she was happy he had said he'd see her at the party."
+  },
+  {
+    "id": "793_7",
+    "gpt_label": "Rachel: And a crappy New Year."
+  },
+  {
+    "id": "474_0",
+    "gpt_label": "Surprise"
+  },
+  {
+    "id": "206_18",
+    "gpt_label": "Carol is angry because she is upset with Ross over a misunderstanding where she claimed to have a son named Jordie, leading to a physical cramp and a confrontation about the situation."
+  },
+  {
+    "id": "558_5",
+    "gpt_label": "Chandler is surprised to hear Rachel telling him she was looking for a fling, which causes him to deny the statement."
+  },
+  {
+    "id": "t_47_0",
+    "gpt_label": "Joey is expressing sadness because Monica told him that Rachel was happy and Monica was not angry or sad, which contradicts his own statement that Rachel was not happy."
+  },
+  {
+    "id": "961_5",
+    "gpt_label": "The target utterance is a direct response to Ross's statement that he was writing a nasty letter to Emily and that it was perfect, which caused Phoebe to express surprise."
+  },
+  {
+    "id": "246_0",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "652_2",
+    "gpt_label": "Chandler's remark about the beautiful woman and her ability to make women look like bald men triggered joy in Monica."
+  },
+  {
+    "id": "964_3",
+    "gpt_label": "The speaker is expressing joy because she received a surprise message from her grandfather after his death."
+  },
+  {
+    "id": "426_5",
+    "gpt_label": "Phoebe expresses joy by offering a gift to Roger and promising to repay him, which directly triggers her delight."
+  },
+  {
+    "id": "967_6",
+    "gpt_label": "Rachel was surprised to hear Joey's name and immediately laughed at the absurdity of the joke, causing her to react with joy."
+  },
+  {
+    "id": "886_13",
+    "gpt_label": "Phoebe is happy because she got the knives without paying for them."
+  },
+  {
+    "id": "680_14",
+    "gpt_label": "Rachel was upset because Monica had told her she had been through so much."
+  },
+  {
+    "id": "450_12",
+    "gpt_label": "Rachel was surprised by Phoebe's explanation that the firefighter had painted her charcoal drawings."
+  },
+  {
+    "id": "878_2",
+    "gpt_label": "Joy is expressed because Joey asks Monica if guys are doing okay, prompting her to share her personal experience of overreacting to life's events."
+  },
+  {
+    "id": "722_1",
+    "gpt_label": "Joey's reaction to \"Much\" was a surprise and a direct acknowledgment of his brother's previous statement, causing him to laugh and express joy."
+  },
+  {
+    "id": "153_0",
+    "gpt_label": "neutral"
+  },
+  {
+    "id": "820_7",
+    "gpt_label": "Joey was surprised to learn his audition went well despite his previous bad experience, leading him to express joy."
+  },
+  {
+    "id": "t_83_4",
+    "gpt_label": "Joy caused by the surprise at Chandler's prank and the subsequent laughter."
+  },
+  {
+    "id": "775_13",
+    "gpt_label": "joy"
+  },
+  {
+    "id": "939_4",
+    "gpt_label": "Surprise triggered by the revelation that phoebe had just engaged Ross, which led to her disbelief that Ross was also involved."
+  },
+  {
+    "id": "657_8",
+    "gpt_label": "Megan asked about the photographer and received a joke about the wedding, leading to her joy."
+  },
+  {
+    "id": "888_8",
+    "gpt_label": "Ross was surprised by Emily's description of Liam's bad knees and the implication that he would be hurt, leading to a sudden shift in his tone."
+  },
+  {
+    "id": "507_14",
+    "gpt_label": "The target utterance expresses joy because Monica's previous statements about \"things happening\" and \"you don't plan these things\" triggered a humorous and playful response from Rachel, indicating a shared understanding of the situation's unpredictability."
+  },
+  {
+    "id": "256_14",
+    "gpt_label": "Rachel is angry because she feels misunderstood by Ross about the seahorse analogy and is frustrated that she cannot explain her own misery to Phoebe while getting her iced tea."
+  },
+  {
+    "id": "912_7",
+    "gpt_label": "Joy caused by the sudden realization that the pants were the only source of heat and the speaker's attempt to use the bathroom."
+  },
+  {
+    "id": "1022_8",
+    "gpt_label": "You found my book?!"
+  },
+  {
+    "id": "t_4_3",
+    "gpt_label": "Surprise"
+  },
+  {
+    "id": "t_22_10",
+    "gpt_label": "Monica is angry because she feels cheated by Chandler's lie about the weekend fight and his refusal to move on."
+  },
+  {
+    "id": "455_3",
+    "gpt_label": "Rachel expresses sadness because of the conflict between her own feelings of being intimidated and Julie's accusation that she is being paranoid, leading to a confrontation about their relationship history."
+  },
+  {
+    "id": "892_1",
+    "gpt_label": "Chandler expresses sadness over Monica's recent negative review and his desire to make her try a new dish, leading to a humorous remark about the front page."
+  },
+  {
+    "id": "933_16",
+    "gpt_label": "Surprise at Monica asking Joey if he works, given Joey's previous refusal and Monica's earlier comment about him not being supposed to go back there."
+  },
+  {
+    "id": "222_1",
+    "gpt_label": "Surprise triggered by Doug's revelation that he signed divorce papers and Chandler's comment about the sexual harassment cases."
+  },
+  {
+    "id": "961_6",
+    "gpt_label": "The speaker is expressing sadness because he was writing a nasty letter to Emily that was perfect and now is covered in various things, which caused him to skip the movie with everyone else."
+  },
+  {
+    "id": "679_13",
+    "gpt_label": "Joey is angry because he is told he cannot use Chandler's computer to find porn, which is a direct trigger for his anger."
+  },
+  {
+    "id": "662_0",
+    "gpt_label": "Joey is shocked by the repeated, absurd joke about losing a girl to a cowboy spraying cologne, which triggers a sudden, incredulous reaction."
+  }
+]

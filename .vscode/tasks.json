@@ -1,0 +1,68 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "运行 test 完整",
+            "type": "shell",
+            "command": "python",
+            "args": [
+                "${workspaceFolder}/code/inference_main.py", 
+                "--split", "test", 
+                "--resume",
+                // "--limit", "100",
+                "--model", "qwen3.5:122b",
+                "--output-path", "${workspaceFolder}/output/result/test_pred_qwen3.5_122b.json",
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "运行 val -qwen3:32b",
+            "type": "shell",
+            "command": "C:/Users/Baosir/.conda/envs/mecec/python.exe",
+            "args": [
+                "${workspaceFolder}/code/inference_main.py", 
+                "--split", "val", 
+                "--no-resume",
+                "--model", "qwen3:32b",
+                "--output-path", "${workspaceFolder}/output/result/val_pred_qwen3_32b_ceshi.json",
+                "--limit", "30",
+                "--top-p","0.6"
+
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "运行 val -qwen3.5:122b",
+            "type": "shell",
+            "command": "C:/Users/Baosir/.conda/envs/mecec/python.exe",
+            "args": [
+                "${workspaceFolder}/code/inference_main.py", 
+                "--split", "val", 
+                "--no-resume",
+                "--model", "qwen3.5:122b",
+                "--output-path", "${workspaceFolder}/output/result/val_pred_qwen3.5_122b.json",
+                // "--limit", "300",
+                "--top-p","0.6"
+
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "测试指标",
+            "type": "shell",
+            "command": "C:/Users/Baosir/.conda/envs/mecec/python.exe",
+            "args": [
+                "${workspaceFolder}/code/evaluate_val_metrics.py", 
+                "--gold-path", "${workspaceFolder}/data/MECEC/processed/val.json",
+                "--pred-path", "${workspaceFolder}/output/submission/val_pred_qwen3_32b_submission.json",
+                "--label-field", "gpt_label",
+                "--bert-model", "H:\\model\\bert-base-uncased",
+                "--local-files-only",
+                "--device", "cpu",
+                "--batch-size", "16"
+
+            ],
+            "problemMatcher": []
+        },
+    ]
+}
